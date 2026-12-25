@@ -1,11 +1,13 @@
 using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Input;
 using System.Windows.Threading;
+using Gift.Commands;
 using Gift.Services;
 using Gift.Windows;
 
@@ -13,7 +15,7 @@ namespace Gift;
 
 public partial class App : Application
 {
-    private const string InstanceMutexName = @"Local\Gift.SingleInstance.6F1C2B7E";
+    private const string InstanceMutexName = Ipc.Protocol.InstanceMutexName;
     private const string ActivateEventName = @"Local\Gift.Activate.6F1C2B7E";
     private const ModifierKeys HotkeyModifiers = ModifierKeys.Control | ModifierKeys.Alt;
     private const Key HotkeyKey = Key.G;
@@ -23,6 +25,7 @@ public partial class App : Application
     private RegisteredWaitHandle? _activateWait;
     private HotkeyManager? _hotkeys;
     private TrayIcon? _tray;
+    private CommandServer? _commands;
     private MainWindow? _mainWindow;
     private RecordingController? _controller;
     private bool _restoreMainWindow;
@@ -32,14 +35,18 @@ public partial class App : Application
     {
         base.OnStartup(e);
 
+        bool background = e.Args is ["--background"];
         _instanceMutex = new Mutex(initiallyOwned: true, InstanceMutexName, out bool isFirstInstance);
         if (!isFirstInstance)
         {
             // Already running: bring that instance's window up instead of starting a second one.
             try
             {
-                using var activate = EventWaitHandle.OpenExisting(ActivateEventName);
-                activate.Set();
+                if (!background)
+                {
+                    using var activate = EventWaitHandle.OpenExisting(ActivateEventName);
+                    activate.Set();
+                }
             }
             catch (WaitHandleCannotBeOpenedException)
             {
@@ -103,11 +110,45 @@ public partial class App : Application
             Timeout.Infinite,
             executeOnlyOnce: false);
 
-        _mainWindow.Show();
+        var handler = new CommandHandler(_controller, settings, visible =>
+        {
+            if (visible)
+            {
+                ShowMainWindow();
+            }
+            else
+            {
+                _restoreMainWindow = false;
+                _mainWindow.Hide();
+            }
+        }, _mainWindow.RefreshPreferences);
+        _commands = new CommandServer(
+            request => Dispatcher.InvokeAsync(() => handler.ExecuteAsync(request)).Task.Unwrap(),
+            () => Dispatcher.InvokeAsync(ExitApplication));
+        try
+        {
+            _commands.Start();
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+        {
+            // A restricted desktop may not allow local pipes. Keep the standalone GUI usable.
+            _commands.Dispose();
+            _commands = null;
+            if (background)
+            {
+                ExitApplication();
+                return;
+            }
+        }
+        if (!background)
+        {
+            _mainWindow.Show();
+        }
     }
 
     protected override void OnExit(ExitEventArgs e)
     {
+        _commands?.Dispose();
         _activateWait?.Unregister(null);
         _activateEvent?.Dispose();
         _hotkeys?.Dispose();

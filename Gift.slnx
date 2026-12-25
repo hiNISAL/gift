@@ -2,6 +2,7 @@
   <Folder Name="/src/">
     <Project Path="src/Gift.Core/Gift.Core.csproj" />
     <Project Path="src/Gift/Gift.csproj" />
+    <Project Path="src/Gift.Cli/Gift.Cli.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/Gift.Core.Tests/Gift.Core.Tests.csproj" />

@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Threading;
 using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Controls;
@@ -30,7 +31,7 @@ public partial class RegionSelectorWindow : Window
     private readonly PixelRect _screen;
     private readonly IReadOnlyList<PixelRect> _windows;
     private readonly IReadOnlyList<MonitorArea> _monitors;
-    private readonly TaskCompletionSource<PixelRect?> _result = new();
+    private readonly TaskCompletionSource<PixelRect?> _result = new(TaskCreationOptions.RunContinuationsAsynchronously);
     private readonly Rectangle[] _handles = new Rectangle[8];
     private readonly Brush _selectionBrush;
     private readonly Brush _hoverBrush;
@@ -100,7 +101,7 @@ public partial class RegionSelectorWindow : Window
     }
 
     /// <summary>Shows the overlay and returns the chosen region in physical screen pixels, or null if cancelled.</summary>
-    public static Task<PixelRect?> SelectAsync()
+    public static async Task<PixelRect?> SelectAsync(CancellationToken cancellationToken)
     {
         WindowHelper.WaitForComposition(); // windows hidden just before must be gone from the snapshot
         var screen = Monitors.VirtualScreen;
@@ -115,7 +116,8 @@ public partial class RegionSelectorWindow : Window
         var window = new RegionSelectorWindow(screen, snapshot, windows, monitors);
         window.Show();
         window.Activate();
-        return window._result.Task;
+        using var registration = cancellationToken.Register(window.Cancel);
+        return await window._result.Task;
     }
 
     private void OnSourceInitialized(object? sender, EventArgs e)

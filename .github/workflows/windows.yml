@@ -22,14 +22,23 @@ jobs:
           dotnet-version: '10.0.x'
       - run: dotnet build Gift.slnx -c Release
       - run: dotnet test Gift.slnx -c Release --no-build --filter 'Category!=Integration'
-      - name: Build both Windows executables
+      - name: Build Windows executables and portable CLI bundle
         if: github.ref_type == 'tag'
-        run: ./tools/Publish-Release.ps1 -Tag $env:GITHUB_REF_NAME
+        run: |
+          ./tools/Publish-Release.ps1 -Tag $env:GITHUB_REF_NAME
+          ./artifacts/publish/cli/gift-cli.exe --version
+          if ($LASTEXITCODE -ne 0) { throw 'CLI version check failed.' }
+          ./artifacts/publish/cli/gift-cli.exe --help
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: github.ref_type == 'tag'
         with:
           name: release
-          path: artifacts/release/${{ github.ref_name }}/
+          path: |
+            artifacts/release/${{ github.ref_name }}/Gift-${{ github.ref_name }}-win-x64-standalone.exe
+            artifacts/release/${{ github.ref_name }}/Gift-${{ github.ref_name }}-win-x64-framework-dependent.exe
+            artifacts/release/${{ github.ref_name }}/Gift-${{ github.ref_name }}-win-x64-with-cli.zip
+            artifacts/release/${{ github.ref_name }}/SHA256SUMS.txt
+            artifacts/release/${{ github.ref_name }}/MD5SUMS.txt
           if-no-files-found: error
           compression-level: 0
           retention-days: 7
@@ -51,12 +60,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          sha256sum --check SHA256SUMS.txt
-          md5sum --check MD5SUMS.txt
+          prefix="Gift-$GITHUB_REF_NAME-win-x64"
+          bundle="$prefix-with-cli.zip"
+          sha256sum --check --strict SHA256SUMS.txt
+          md5sum --check --strict MD5SUMS.txt
+          unzip -tq "$bundle"
+          test "$(unzip -Z1 "$bundle" | LC_ALL=C sort)" = "$(printf 'Gift.exe\ngift-cli.exe')"
+          unzip -p "$bundle" Gift.exe | cmp - "$prefix-standalone.exe"
           flags=()
           if [[ "$GITHUB_REF_NAME" == *-* ]]; then flags+=(--prerelease); fi
           gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" \
             --verify-tag --draft "${flags[@]}" --title "Gift $GITHUB_REF_NAME" \
-            --generate-notes --notes "Download the standalone EXE to run Gift on Windows x64. The smaller framework-dependent EXE requires .NET 10 Desktop Runtime x64." \
-            "Gift-$GITHUB_REF_NAME-win-x64-standalone.exe" \
-            "Gift-$GITHUB_REF_NAME-win-x64-framework-dependent.exe" SHA256SUMS.txt MD5SUMS.txt
+            --generate-notes --notes "For Windows x64, download the standalone EXE or extract the with-cli ZIP to use Gift.exe and gift-cli.exe together. The smaller framework-dependent EXE requires .NET 10 Desktop Runtime x64." \
+            "$prefix-standalone.exe" "$prefix-framework-dependent.exe" "$bundle" SHA256SUMS.txt MD5SUMS.txt

@@ -16,7 +16,7 @@
     <RootNamespace>Gift</RootNamespace>
     <Product>Gift</Product>
     <Description>Record a screen region as an animated GIF</Description>
-    <Version>0.1.0</Version>
+    <Version>0.2.0</Version>
     <!-- WFO0003 asks WinForms apps to set DPI mode in code; this is a WPF app, where app.manifest is the right place. -->
     <NoWarn>$(NoWarn);WFO0003</NoWarn>
   </PropertyGroup>
@@ -27,6 +27,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Gift.Core\Gift.Core.csproj" />
+    <Compile Include="..\Gift.Cli\Protocol.cs" Link="Commands\Protocol.cs" />
     <InternalsVisibleTo Include="Gift.Tests" />
   </ItemGroup>
 

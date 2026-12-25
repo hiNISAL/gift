@@ -82,6 +82,12 @@ public partial class MainWindow : Window
         Close();
     }
 
+    internal void RefreshPreferences(ThemePreference theme)
+    {
+        _themePreference = theme;
+        UpdateLanguage();
+    }
+
     protected override void OnClosing(CancelEventArgs e)
     {
         if (!_exiting)

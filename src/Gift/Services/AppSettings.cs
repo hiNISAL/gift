@@ -6,7 +6,7 @@ using Gift.Core.Recording;
 namespace Gift.Services;
 
 /// <summary>User settings, stored as JSON in %APPDATA%\Gift. Recording options have no UI yet.</summary>
-internal sealed class AppSettings
+internal sealed record AppSettings
 {
     private static readonly JsonSerializerOptions JsonOptions = new() { WriteIndented = true };
 
@@ -47,11 +47,25 @@ internal sealed class AppSettings
     {
         try
         {
-            Directory.CreateDirectory(Path.GetDirectoryName(FilePath)!);
-            File.WriteAllText(FilePath, JsonSerializer.Serialize(this, JsonOptions));
+            SaveOrThrow();
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
         {
+        }
+    }
+
+    public void SaveOrThrow()
+    {
+        Directory.CreateDirectory(Path.GetDirectoryName(FilePath)!);
+        string temporary = FilePath + "." + Guid.NewGuid().ToString("N") + ".tmp";
+        try
+        {
+            File.WriteAllText(temporary, JsonSerializer.Serialize(this, JsonOptions));
+            File.Move(temporary, FilePath, overwrite: true);
+        }
+        finally
+        {
+            File.Delete(temporary);
         }
     }
 

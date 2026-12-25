@@ -101,24 +101,20 @@ public sealed class GifRecorder
     /// <summary>Stops capturing and deletes the output file.</summary>
     public async Task DiscardAsync()
     {
+        var encodeTask = _encodeTask ?? throw new InvalidOperationException("The recorder has not been started.");
         _discard = true;
         RequestStop();
         try
         {
-            await Completion.ConfigureAwait(false);
+            await encodeTask.ConfigureAwait(false);
         }
         catch
         {
             // The recording is thrown away anyway.
         }
 
-        try
-        {
-            File.Delete(OutputPath);
-        }
-        catch (IOException)
-        {
-        }
+        // Discard is only successful when the temporary recording has actually gone.
+        File.Delete(OutputPath);
     }
 
     private void RequestStop()
