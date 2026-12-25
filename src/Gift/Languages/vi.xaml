@@ -12,6 +12,13 @@
     <sys:String x:Key="Loc.Shortcut">Phím tắt</sys:String>
     <sys:String x:Key="Loc.ShortcutHint">Nhấn để chọn vùng. Nhấn lần nữa để dừng quay.</sys:String>
     <sys:String x:Key="Loc.ShortcutBusy">Phím tắt đã được dùng. Dùng nút trên để chọn vùng.</sys:String>
+    <sys:String x:Key="Loc.ShortcutEdit">Đổi phím tắt</sys:String>
+    <sys:String x:Key="Loc.ShortcutPress">Nhấn phím tắt mới…</sys:String>
+    <sys:String x:Key="Loc.ShortcutReset">Khôi phục phím tắt mặc định</sys:String>
+    <sys:String x:Key="Loc.ShortcutInput">Dùng {0} cùng chữ cái hoặc chữ số, hoặc nhấn F1–F12. Nhấn Esc để hủy.</sys:String>
+    <sys:String x:Key="Loc.ShortcutInvalid">Phím tắt không hợp lệ. Hãy thử tổ hợp khác.</sys:String>
+    <sys:String x:Key="Loc.ShortcutConflict">Không thể dùng phím tắt này. Hãy chọn tổ hợp khác.</sys:String>
+    <sys:String x:Key="Loc.ShortcutSaveError">Không thể lưu phím tắt.</sys:String>
     <sys:String x:Key="Loc.TrayHint">Khi đóng cửa sổ, Gift vẫn chạy trong khay hệ thống.</sys:String>
 
     <sys:String x:Key="Loc.OpenGift">Mở Gift</sys:String>

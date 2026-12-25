@@ -12,6 +12,13 @@
     <sys:String x:Key="Loc.Shortcut">Atalho</sys:String>
     <sys:String x:Key="Loc.ShortcutHint">Pressione para selecionar uma área. Pressione de novo para parar a gravação.</sys:String>
     <sys:String x:Key="Loc.ShortcutBusy">Atalho indisponível. Use o botão acima para selecionar uma área.</sys:String>
+    <sys:String x:Key="Loc.ShortcutEdit">Alterar atalho</sys:String>
+    <sys:String x:Key="Loc.ShortcutPress">Pressione o novo atalho…</sys:String>
+    <sys:String x:Key="Loc.ShortcutReset">Restaurar atalho padrão</sys:String>
+    <sys:String x:Key="Loc.ShortcutInput">Use {0} com uma letra ou número ou pressione F1–F12. Esc para cancelar.</sys:String>
+    <sys:String x:Key="Loc.ShortcutInvalid">Atalho inválido. Tente outra combinação.</sys:String>
+    <sys:String x:Key="Loc.ShortcutConflict">Atalho indisponível. Escolha outro.</sys:String>
+    <sys:String x:Key="Loc.ShortcutSaveError">Não foi possível salvar o atalho.</sys:String>
     <sys:String x:Key="Loc.TrayHint">Ao fechar a janela, o Gift continua na área de notificação.</sys:String>
 
     <sys:String x:Key="Loc.OpenGift">Abrir Gift</sys:String>

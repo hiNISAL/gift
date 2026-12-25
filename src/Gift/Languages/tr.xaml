@@ -12,6 +12,13 @@
     <sys:String x:Key="Loc.Shortcut">Kısayol</sys:String>
     <sys:String x:Key="Loc.ShortcutHint">Alan seçmek için basın. Kaydı durdurmak için tekrar basın.</sys:String>
     <sys:String x:Key="Loc.ShortcutBusy">Kısayol kullanılamıyor. Üstteki düğmeyle alan seçin.</sys:String>
+    <sys:String x:Key="Loc.ShortcutEdit">Kısayolu değiştir</sys:String>
+    <sys:String x:Key="Loc.ShortcutPress">Yeni kısayola basın…</sys:String>
+    <sys:String x:Key="Loc.ShortcutReset">Varsayılan kısayola dön</sys:String>
+    <sys:String x:Key="Loc.ShortcutInput">{0} ile bir harf veya rakama ya da F1–F12 tuşlarından birine basın. İptal için Esc.</sys:String>
+    <sys:String x:Key="Loc.ShortcutInvalid">Geçersiz kısayol. Başka bir birleşim deneyin.</sys:String>
+    <sys:String x:Key="Loc.ShortcutConflict">Kısayol kullanılamıyor. Başka bir kısayol seçin.</sys:String>
+    <sys:String x:Key="Loc.ShortcutSaveError">Kısayol kaydedilemedi.</sys:String>
     <sys:String x:Key="Loc.TrayHint">Pencereyi kapattığınızda Gift sistem tepsisinde çalışmaya devam eder.</sys:String>
 
     <sys:String x:Key="Loc.OpenGift">Gift’i aç</sys:String>

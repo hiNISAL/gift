@@ -12,6 +12,13 @@
     <sys:String x:Key="Loc.Shortcut">Сочетание клавиш</sys:String>
     <sys:String x:Key="Loc.ShortcutHint">Нажмите для выбора области. Нажмите ещё раз, чтобы остановить запись.</sys:String>
     <sys:String x:Key="Loc.ShortcutBusy">Сочетание занято. Выберите область кнопкой выше.</sys:String>
+    <sys:String x:Key="Loc.ShortcutEdit">Изменить сочетание клавиш</sys:String>
+    <sys:String x:Key="Loc.ShortcutPress">Нажмите новое сочетание…</sys:String>
+    <sys:String x:Key="Loc.ShortcutReset">Вернуть исходное сочетание</sys:String>
+    <sys:String x:Key="Loc.ShortcutInput">Нажмите {0} с буквой или цифрой либо F1–F12. Esc для отмены.</sys:String>
+    <sys:String x:Key="Loc.ShortcutInvalid">Недопустимое сочетание. Попробуйте другое.</sys:String>
+    <sys:String x:Key="Loc.ShortcutConflict">Сочетание недоступно. Выберите другое.</sys:String>
+    <sys:String x:Key="Loc.ShortcutSaveError">Не удалось сохранить сочетание клавиш.</sys:String>
     <sys:String x:Key="Loc.TrayHint">При закрытии окна Gift остаётся в области уведомлений.</sys:String>
 
     <sys:String x:Key="Loc.OpenGift">Открыть Gift</sys:String>

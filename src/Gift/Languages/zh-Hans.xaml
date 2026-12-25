@@ -12,6 +12,13 @@
     <sys:String x:Key="Loc.Shortcut">快捷键</sys:String>
     <sys:String x:Key="Loc.ShortcutHint">按快捷键框选区域，录制中再按一次即可停止。</sys:String>
     <sys:String x:Key="Loc.ShortcutBusy">快捷键已被占用，请用上方按钮选择录制区域。</sys:String>
+    <sys:String x:Key="Loc.ShortcutEdit">修改快捷键</sys:String>
+    <sys:String x:Key="Loc.ShortcutPress">按下新的快捷键…</sys:String>
+    <sys:String x:Key="Loc.ShortcutReset">恢复默认快捷键</sys:String>
+    <sys:String x:Key="Loc.ShortcutInput">用 {0} 搭配字母或数字，或按 F1–F12。按 Esc 取消。</sys:String>
+    <sys:String x:Key="Loc.ShortcutInvalid">不支持这组快捷键，请尝试其他组合。</sys:String>
+    <sys:String x:Key="Loc.ShortcutConflict">这组快捷键不可用，请换一组。</sys:String>
+    <sys:String x:Key="Loc.ShortcutSaveError">无法保存快捷键。</sys:String>
     <sys:String x:Key="Loc.TrayHint">关闭窗口后，Gift 会在系统托盘继续运行。</sys:String>
 
     <sys:String x:Key="Loc.OpenGift">打开主窗口</sys:String>

@@ -36,3 +36,8 @@ settings.json
 *.snk
 *.pubxml
 *.publishsettings
+
+## macOS / SwiftPM
+.build/
+.swiftpm/
+.DS_Store

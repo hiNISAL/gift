@@ -12,6 +12,13 @@
     <sys:String x:Key="Loc.Shortcut">Pintasan</sys:String>
     <sys:String x:Key="Loc.ShortcutHint">Tekan untuk memilih area. Tekan lagi untuk berhenti merekam.</sys:String>
     <sys:String x:Key="Loc.ShortcutBusy">Pintasan sudah digunakan. Pilih area dengan tombol di atas.</sys:String>
+    <sys:String x:Key="Loc.ShortcutEdit">Ubah pintasan</sys:String>
+    <sys:String x:Key="Loc.ShortcutPress">Tekan pintasan baru…</sys:String>
+    <sys:String x:Key="Loc.ShortcutReset">Pulihkan pintasan default</sys:String>
+    <sys:String x:Key="Loc.ShortcutInput">Gunakan {0} dengan huruf atau angka, atau tekan F1–F12. Esc untuk batal.</sys:String>
+    <sys:String x:Key="Loc.ShortcutInvalid">Pintasan tidak valid. Coba kombinasi lain.</sys:String>
+    <sys:String x:Key="Loc.ShortcutConflict">Pintasan tidak tersedia. Pilih yang lain.</sys:String>
+    <sys:String x:Key="Loc.ShortcutSaveError">Pintasan gagal disimpan.</sys:String>
     <sys:String x:Key="Loc.TrayHint">Saat jendela ditutup, Gift tetap berjalan di baki sistem.</sys:String>
 
     <sys:String x:Key="Loc.OpenGift">Buka Gift</sys:String>

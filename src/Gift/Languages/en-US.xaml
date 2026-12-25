@@ -12,6 +12,13 @@
     <sys:String x:Key="Loc.Shortcut">Shortcut</sys:String>
     <sys:String x:Key="Loc.ShortcutHint">Press to select an area. Press again to stop recording.</sys:String>
     <sys:String x:Key="Loc.ShortcutBusy">Shortcut unavailable. Use the button above to select an area.</sys:String>
+    <sys:String x:Key="Loc.ShortcutEdit">Edit shortcut</sys:String>
+    <sys:String x:Key="Loc.ShortcutPress">Press a new shortcut…</sys:String>
+    <sys:String x:Key="Loc.ShortcutReset">Restore default shortcut</sys:String>
+    <sys:String x:Key="Loc.ShortcutInput">Use {0} with a letter or number, or press F1–F12. Esc cancels.</sys:String>
+    <sys:String x:Key="Loc.ShortcutInvalid">Invalid shortcut. Try another combination.</sys:String>
+    <sys:String x:Key="Loc.ShortcutConflict">Shortcut unavailable. Choose another one.</sys:String>
+    <sys:String x:Key="Loc.ShortcutSaveError">Could not save the shortcut.</sys:String>
     <sys:String x:Key="Loc.TrayHint">Closing this window keeps Gift in the system tray.</sys:String>
 
     <sys:String x:Key="Loc.OpenGift">Open Gift</sys:String>

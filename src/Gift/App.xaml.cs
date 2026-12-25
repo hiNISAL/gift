@@ -5,7 +5,6 @@ using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows;
-using System.Windows.Input;
 using System.Windows.Threading;
 using Gift.Commands;
 using Gift.Services;
@@ -17,8 +16,6 @@ public partial class App : Application
 {
     private const string InstanceMutexName = Ipc.Protocol.InstanceMutexName;
     private const string ActivateEventName = @"Local\Gift.Activate.6F1C2B7E";
-    private const ModifierKeys HotkeyModifiers = ModifierKeys.Control | ModifierKeys.Alt;
-    private const Key HotkeyKey = Key.G;
 
     private Mutex? _instanceMutex;
     private EventWaitHandle? _activateEvent;
@@ -70,11 +67,20 @@ public partial class App : Application
         _controller.SessionEnded += OnSessionEnded;
 
         _hotkeys = new HotkeyManager();
-        bool hotkeyRegistered = _hotkeys.Register(HotkeyModifiers, HotkeyKey);
-        _hotkeys.Pressed += (_, _) => _controller.OnHotkey();
-        string hotkeyText = HotkeyManager.Format(HotkeyModifiers, HotkeyKey);
+        var shortcut = settings.Shortcut.IsValid() ? settings.Shortcut : HotkeyBinding.Default;
+        bool hotkeyRegistered = _hotkeys.Register(shortcut);
+        _hotkeys.Pressed += (_, _) =>
+        {
+            if (_mainWindow?.IsEditingShortcut == true)
+            {
+                _mainWindow.CancelShortcutEdit();
+                return;
+            }
 
-        _tray = new TrayIcon(hotkeyRegistered ? hotkeyText : null);
+            _controller.OnHotkey();
+        };
+
+        _tray = new TrayIcon(_hotkeys.Current?.ToString());
         _tray.RecordRequested += async (_, _) =>
         {
             await Task.Delay(150); // let the tray menu disappear before the screen is frozen
@@ -84,9 +90,27 @@ public partial class App : Application
         _tray.ExitRequested += (_, _) => ExitApplication();
 
         _mainWindow = new MainWindow(
-            HotkeyManager.KeyNames(HotkeyModifiers, HotkeyKey),
+            shortcut,
             hotkeyRegistered,
             settings.Theme,
+            changeShortcut: candidate =>
+            {
+                try
+                {
+                    if (!_hotkeys.Register(candidate, () => (settings with { Shortcut = candidate }).SaveOrThrow()))
+                    {
+                        return "ShortcutConflict";
+                    }
+                }
+                catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+                {
+                    return "ShortcutSaveError";
+                }
+
+                settings.Shortcut = candidate;
+                _tray.SetHotkey(candidate.ToString());
+                return null;
+            },
             startRecording: () => _ = _controller.RunAsync(),
             themeSelected: theme =>
             {

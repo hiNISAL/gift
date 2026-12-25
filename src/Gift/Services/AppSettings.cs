@@ -24,6 +24,8 @@ internal sealed record AppSettings
 
     public ThemePreference Theme { get; set; } = ThemePreference.System;
 
+    public HotkeyBinding Shortcut { get; set; } = HotkeyBinding.Default;
+
     public string Language { get; set; } = LanguageManager.SystemLanguage;
 
     public static AppSettings Load()

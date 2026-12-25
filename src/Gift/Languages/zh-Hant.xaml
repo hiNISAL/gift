@@ -12,6 +12,13 @@
     <sys:String x:Key="Loc.Shortcut">快速鍵</sys:String>
     <sys:String x:Key="Loc.ShortcutHint">按快速鍵選取範圍，錄製時再按一次即可停止。</sys:String>
     <sys:String x:Key="Loc.ShortcutBusy">快速鍵已被占用，請用上方按鈕選取錄製範圍。</sys:String>
+    <sys:String x:Key="Loc.ShortcutEdit">修改快速鍵</sys:String>
+    <sys:String x:Key="Loc.ShortcutPress">按下新的快速鍵…</sys:String>
+    <sys:String x:Key="Loc.ShortcutReset">恢復預設快速鍵</sys:String>
+    <sys:String x:Key="Loc.ShortcutInput">用 {0} 搭配字母或數字，或按 F1–F12。按 Esc 取消。</sys:String>
+    <sys:String x:Key="Loc.ShortcutInvalid">不支援這組快速鍵，請試試其他組合。</sys:String>
+    <sys:String x:Key="Loc.ShortcutConflict">這組快速鍵無法使用，請換一組。</sys:String>
+    <sys:String x:Key="Loc.ShortcutSaveError">無法儲存快速鍵。</sys:String>
     <sys:String x:Key="Loc.TrayHint">關閉視窗後，Gift 會在系統匣繼續執行。</sys:String>
 
     <sys:String x:Key="Loc.OpenGift">開啟主視窗</sys:String>

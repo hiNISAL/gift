@@ -12,6 +12,13 @@
     <sys:String x:Key="Loc.Shortcut">ショートカット</sys:String>
     <sys:String x:Key="Loc.ShortcutHint">押すと範囲を選択、録画中にもう一度押すと停止します。</sys:String>
     <sys:String x:Key="Loc.ShortcutBusy">このキーは使用中です。上のボタンで範囲を選択してください。</sys:String>
+    <sys:String x:Key="Loc.ShortcutEdit">ショートカットを変更</sys:String>
+    <sys:String x:Key="Loc.ShortcutPress">新しいキーを押してください…</sys:String>
+    <sys:String x:Key="Loc.ShortcutReset">標準のショートカットに戻す</sys:String>
+    <sys:String x:Key="Loc.ShortcutInput">{0} と英数字を組み合わせるか、F1～F12 を押します。Esc でキャンセル。</sys:String>
+    <sys:String x:Key="Loc.ShortcutInvalid">未対応の組み合わせです。別のキーをお試しください。</sys:String>
+    <sys:String x:Key="Loc.ShortcutConflict">このショートカットは使えません。別のキーを選んでください。</sys:String>
+    <sys:String x:Key="Loc.ShortcutSaveError">ショートカットを保存できませんでした。</sys:String>
     <sys:String x:Key="Loc.TrayHint">ウィンドウを閉じても、Gift は通知領域に残ります。</sys:String>
 
     <sys:String x:Key="Loc.OpenGift">Gift を開く</sys:String>

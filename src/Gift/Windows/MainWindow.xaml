@@ -78,7 +78,7 @@
         <!-- Record -->
         <Border Style="{StaticResource Card}" Margin="0,20,0,0" Padding="16">
             <StackPanel>
-                <Button Style="{StaticResource Button.Accent}" MinHeight="48" Click="OnRecordClick" ui:Ui.CornerRadius="8"
+                <Button x:Name="RecordButton" Style="{StaticResource Button.Accent}" MinHeight="48" Click="OnRecordClick" ui:Ui.CornerRadius="8"
                         AutomationProperties.Name="{DynamicResource Loc.ChooseArea}" IsDefault="True">
                     <StackPanel Orientation="Horizontal">
                         <Grid Width="18" Height="18" Margin="0,0,10,0" VerticalAlignment="Center">
@@ -89,12 +89,26 @@
                     </StackPanel>
                 </Button>
 
-                <DockPanel Margin="2,14,2,0">
-                    <StackPanel x:Name="HotkeyKeys" DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center" />
-                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
-                        <TextBlock Style="{StaticResource Text.Icon}" Text="&#xE765;" Foreground="{DynamicResource Brush.TextSecondary}" />
-                        <TextBlock Text="{DynamicResource Loc.Shortcut}" Margin="8,0,0,0" VerticalAlignment="Center" />
+                <DockPanel Margin="2,10,2,0">
+                    <Button x:Name="EditShortcut" DockPanel.Dock="Right" Style="{StaticResource Button.Subtle}"
+                            Padding="4,0" MinHeight="30" Click="OnEditShortcut" ToolTip="{DynamicResource Loc.ShortcutEdit}"
+                            AutomationProperties.Name="{DynamicResource Loc.ShortcutEdit}">
+                        <StackPanel Orientation="Horizontal">
+                            <StackPanel x:Name="HotkeyKeys" Orientation="Horizontal" VerticalAlignment="Center" />
+                            <TextBlock Style="{StaticResource Text.Icon}" Text="&#xE70F;" Margin="8,0,0,0" FontSize="13"
+                                       Foreground="{DynamicResource Brush.TextSecondary}" VerticalAlignment="Center" />
+                        </StackPanel>
+                    </Button>
+                    <StackPanel x:Name="ShortcutActions" DockPanel.Dock="Right" Orientation="Horizontal" Visibility="Collapsed">
+                        <Button x:Name="ResetShortcut" Style="{StaticResource Button.Subtle}" Padding="6,0" MinHeight="30" Click="OnResetShortcut"
+                                AutomationProperties.Name="{DynamicResource Loc.ShortcutReset}" ToolTip="{DynamicResource Loc.ShortcutReset}">
+                            <TextBlock Style="{StaticResource Text.Icon}" Text="&#xE777;" FontSize="14" />
+                        </Button>
+                        <Button x:Name="CancelShortcut" Style="{StaticResource Button.Subtle}" Padding="6,0" MinHeight="30" Click="OnCancelShortcut"
+                                Content="{DynamicResource Loc.Cancel}" ToolTip="{DynamicResource Loc.CancelHint}" />
                     </StackPanel>
+                    <TextBlock Style="{StaticResource Text.Icon}" Text="&#xE765;" Foreground="{DynamicResource Brush.TextSecondary}" VerticalAlignment="Center" />
+                    <TextBlock x:Name="ShortcutLabel" Text="{DynamicResource Loc.Shortcut}" Margin="8,0,0,0" TextWrapping="Wrap" VerticalAlignment="Center" />
                 </DockPanel>
                 <TextBlock x:Name="HotkeyNote" Style="{StaticResource Text.Caption}" Margin="2,8,2,0" TextWrapping="Wrap"
                            Text="{DynamicResource Loc.ShortcutHint}" />

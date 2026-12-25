@@ -14,7 +14,7 @@ internal sealed class TrayIcon : IDisposable
     private readonly Forms.ToolStripMenuItem _recordItem;
     private readonly Forms.ToolStripMenuItem _openItem;
     private readonly Forms.ToolStripMenuItem _exitItem;
-    private readonly string? _hotkeyText;
+    private string? _hotkeyText;
     private bool _backgroundTipShown;
 
     public TrayIcon(string? hotkeyText)
@@ -25,9 +25,7 @@ internal sealed class TrayIcon : IDisposable
             Padding = new Forms.Padding(4),
             Font = new Drawing.Font("Segoe UI", 9.5f),
         };
-        _hotkeyText = hotkeyText;
         _recordItem = AddItem(() => RecordRequested?.Invoke(this, EventArgs.Empty));
-        _recordItem.ShortcutKeyDisplayString = hotkeyText;
         _recordItem.Font = new Drawing.Font(_menu.Font, Drawing.FontStyle.Bold);
         _openItem = AddItem(() => OpenRequested?.Invoke(this, EventArgs.Empty));
         _menu.Items.Add(new Forms.ToolStripSeparator());
@@ -48,7 +46,7 @@ internal sealed class TrayIcon : IDisposable
             Icon = LoadIcon(),
             ContextMenuStrip = _menu,
         };
-        RefreshLabels();
+        SetHotkey(hotkeyText);
         LanguageManager.LanguageChanged += OnLanguageChanged;
         _icon.Visible = true;
         _icon.MouseClick += (_, e) =>
@@ -77,6 +75,13 @@ internal sealed class TrayIcon : IDisposable
         _backgroundTipShown = true;
         string help = _hotkeyText is null ? LanguageManager.Get("TrayNoShortcut") : LanguageManager.Format("TrayHelp", _hotkeyText);
         _icon.ShowBalloonTip(3000, LanguageManager.Get("TrayRunning"), help, Forms.ToolTipIcon.None);
+    }
+
+    public void SetHotkey(string? hotkeyText)
+    {
+        _hotkeyText = hotkeyText;
+        _recordItem.ShortcutKeyDisplayString = hotkeyText;
+        RefreshLabels();
     }
 
     public void SetBusy(bool busy)

@@ -1,5 +1,4 @@
 using System;
-using System.Collections.Generic;
 using System.Windows.Input;
 using System.Windows.Interop;
 using static Gift.Interop.Win32;
@@ -9,9 +8,9 @@ namespace Gift.Services;
 /// <summary>Registers a system-wide hotkey and raises <see cref="Pressed"/> on the UI thread.</summary>
 internal sealed class HotkeyManager : IDisposable
 {
-    private const int HotkeyId = 0x4749;
+    private int _hotkeyId = 0x4749;
     private readonly HwndSource _sink;
-    private bool _registered;
+    public HotkeyBinding? Current { get; private set; }
 
     public HotkeyManager()
     {
@@ -22,43 +21,40 @@ internal sealed class HotkeyManager : IDisposable
 
     public event EventHandler? Pressed;
 
-    public bool Register(ModifierKeys modifiers, Key key)
+    public bool Register(HotkeyBinding binding, Action? persist = null)
     {
+        if (!binding.IsValid())
+        {
+            return false;
+        }
+
+        if (Current == binding)
+        {
+            return true;
+        }
+
+        // Use a separate ID so a conflict or failed settings write leaves the old binding live.
+        int nextId = _hotkeyId == 0xBFFF ? 0x4749 : _hotkeyId + 1;
+        uint virtualKey = (uint)KeyInterop.VirtualKeyFromKey(binding.Key);
+        if (!RegisterHotKey(_sink.Handle, nextId, (uint)binding.Modifiers | MOD_NOREPEAT, virtualKey))
+        {
+            return false;
+        }
+
+        try
+        {
+            persist?.Invoke();
+        }
+        catch
+        {
+            UnregisterHotKey(_sink.Handle, nextId);
+            throw;
+        }
+
         Unregister();
-        uint virtualKey = (uint)KeyInterop.VirtualKeyFromKey(key);
-        // ModifierKeys uses the same bit values as MOD_ALT / MOD_CONTROL / MOD_SHIFT / MOD_WIN.
-        _registered = RegisterHotKey(_sink.Handle, HotkeyId, (uint)modifiers | MOD_NOREPEAT, virtualKey);
-        return _registered;
-    }
-
-    public static string Format(ModifierKeys modifiers, Key key) => string.Join(" + ", KeyNames(modifiers, key));
-
-    /// <summary>Key names in display order, e.g. ["Ctrl", "Alt", "G"].</summary>
-    public static IReadOnlyList<string> KeyNames(ModifierKeys modifiers, Key key)
-    {
-        var parts = new List<string>();
-        if (modifiers.HasFlag(ModifierKeys.Control))
-        {
-            parts.Add("Ctrl");
-        }
-
-        if (modifiers.HasFlag(ModifierKeys.Alt))
-        {
-            parts.Add("Alt");
-        }
-
-        if (modifiers.HasFlag(ModifierKeys.Shift))
-        {
-            parts.Add("Shift");
-        }
-
-        if (modifiers.HasFlag(ModifierKeys.Windows))
-        {
-            parts.Add("Win");
-        }
-
-        parts.Add(key.ToString());
-        return parts;
+        _hotkeyId = nextId;
+        Current = binding;
+        return true;
     }
 
     public void Dispose()
@@ -69,16 +65,16 @@ internal sealed class HotkeyManager : IDisposable
 
     private void Unregister()
     {
-        if (_registered)
+        if (Current.HasValue)
         {
-            UnregisterHotKey(_sink.Handle, HotkeyId);
-            _registered = false;
+            UnregisterHotKey(_sink.Handle, _hotkeyId);
+            Current = null;
         }
     }
 
     private IntPtr WndProc(IntPtr hwnd, int msg, IntPtr wParam, IntPtr lParam, ref bool handled)
     {
-        if (msg == WM_HOTKEY && wParam.ToInt32() == HotkeyId)
+        if (msg == WM_HOTKEY && wParam.ToInt32() == _hotkeyId && Current.HasValue)
         {
             handled = true;
             Pressed?.Invoke(this, EventArgs.Empty);

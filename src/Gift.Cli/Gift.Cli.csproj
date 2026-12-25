@@ -8,6 +8,6 @@
     <RootNamespace>Gift.Cli</RootNamespace>
     <Product>Gift</Product>
     <Description>Control the Gift screen recorder</Description>
-    <Version>0.2.0</Version>
+    <Version>0.3.0</Version>
   </PropertyGroup>
 </Project>

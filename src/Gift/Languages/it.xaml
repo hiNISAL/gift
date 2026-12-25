@@ -12,6 +12,13 @@
     <sys:String x:Key="Loc.Shortcut">Scorciatoia</sys:String>
     <sys:String x:Key="Loc.ShortcutHint">Premi per scegliere un’area. Premi di nuovo per fermare la registrazione.</sys:String>
     <sys:String x:Key="Loc.ShortcutBusy">Scorciatoia non disponibile. Usa il pulsante in alto per scegliere un’area.</sys:String>
+    <sys:String x:Key="Loc.ShortcutEdit">Modifica scorciatoia</sys:String>
+    <sys:String x:Key="Loc.ShortcutPress">Premi la nuova scorciatoia…</sys:String>
+    <sys:String x:Key="Loc.ShortcutReset">Ripristina la scorciatoia predefinita</sys:String>
+    <sys:String x:Key="Loc.ShortcutInput">Usa {0} con una lettera o una cifra oppure premi F1–F12. Esc per annullare.</sys:String>
+    <sys:String x:Key="Loc.ShortcutInvalid">Scorciatoia non valida. Prova un’altra combinazione.</sys:String>
+    <sys:String x:Key="Loc.ShortcutConflict">Scorciatoia non disponibile. Scegline un’altra.</sys:String>
+    <sys:String x:Key="Loc.ShortcutSaveError">Impossibile salvare la scorciatoia.</sys:String>
     <sys:String x:Key="Loc.TrayHint">Quando chiudi la finestra, Gift resta nell’area di notifica.</sys:String>
 
     <sys:String x:Key="Loc.OpenGift">Apri Gift</sys:String>

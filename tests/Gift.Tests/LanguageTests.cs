@@ -57,7 +57,8 @@ public class LanguageTests
                 LanguageManager.Apply(LanguageManager.Fallback);
                 var original = LanguageManager.Load(LanguageManager.Fallback);
                 var keys = original.Keys.Cast<string>().Order().ToArray();
-                var window = new MainWindow(["Ctrl", "Alt", "G"], true, ThemePreference.System,
+                string? shortcutError = null;
+                var window = new MainWindow(HotkeyBinding.Default, true, ThemePreference.System, _ => shortcutError,
                     () => { }, _ => { }, LanguageManager.Apply);
                 var items = window.LanguageMenu.Items.Cast<MenuItem>().ToArray();
                 Assert.Equal(LanguageManager.Languages.Count + 1, items.Length);
@@ -87,6 +88,25 @@ public class LanguageTests
                     Assert.DoesNotContain('|', LanguageManager.Get("GifFilter"));
                 }
 
+                void Click(Button button) => button.RaiseEvent(new System.Windows.RoutedEventArgs(Button.ClickEvent, button));
+
+                Click(window.EditShortcut);
+                Assert.True(window.IsEditingShortcut);
+                Assert.False(window.RecordButton.IsEnabled);
+                Assert.Contains("Ctrl / Alt / Win", window.HotkeyNote.Text);
+                shortcutError = "ShortcutConflict";
+                Click(window.ResetShortcut);
+                Assert.True(window.IsEditingShortcut);
+                Assert.Equal(LanguageManager.Get("ShortcutConflict"), window.HotkeyNote.Text);
+                Click(window.CancelShortcut);
+                Assert.False(window.IsEditingShortcut);
+                Assert.True(window.RecordButton.IsEnabled);
+                Assert.Equal(LanguageManager.Get("ShortcutHint"), window.HotkeyNote.Text);
+                shortcutError = null;
+                Click(window.EditShortcut);
+                Click(window.ResetShortcut);
+                Assert.False(window.IsEditingShortcut);
+                Assert.Equal(5, window.HotkeyKeys.Children.Count);
                 window.CloseForExit();
                 app.Shutdown();
             }

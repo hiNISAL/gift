@@ -12,6 +12,13 @@
     <sys:String x:Key="Loc.Shortcut">Tastenkürzel</sys:String>
     <sys:String x:Key="Loc.ShortcutHint">Zum Auswählen drücken, zum Beenden der Aufnahme erneut drücken.</sys:String>
     <sys:String x:Key="Loc.ShortcutBusy">Tastenkürzel belegt. Bereich über die Schaltfläche oben auswählen.</sys:String>
+    <sys:String x:Key="Loc.ShortcutEdit">Tastenkürzel ändern</sys:String>
+    <sys:String x:Key="Loc.ShortcutPress">Neues Kürzel drücken…</sys:String>
+    <sys:String x:Key="Loc.ShortcutReset">Standardkürzel wiederherstellen</sys:String>
+    <sys:String x:Key="Loc.ShortcutInput">{0} mit Buchstabe oder Ziffer kombinieren oder F1–F12 drücken. Esc zum Abbrechen.</sys:String>
+    <sys:String x:Key="Loc.ShortcutInvalid">Ungültiges Tastenkürzel. Andere Kombination versuchen.</sys:String>
+    <sys:String x:Key="Loc.ShortcutConflict">Tastenkürzel nicht verfügbar. Ein anderes auswählen.</sys:String>
+    <sys:String x:Key="Loc.ShortcutSaveError">Das Tastenkürzel konnte nicht gespeichert werden.</sys:String>
     <sys:String x:Key="Loc.TrayHint">Nach dem Schließen bleibt Gift im Infobereich aktiv.</sys:String>
 
     <sys:String x:Key="Loc.OpenGift">Gift öffnen</sys:String>

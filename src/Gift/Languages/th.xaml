@@ -12,6 +12,13 @@
     <sys:String x:Key="Loc.Shortcut">แป้นพิมพ์ลัด</sys:String>
     <sys:String x:Key="Loc.ShortcutHint">กดเพื่อเลือกพื้นที่ กดอีกครั้งเพื่อหยุดบันทึก</sys:String>
     <sys:String x:Key="Loc.ShortcutBusy">แป้นพิมพ์ลัดนี้ใช้ไม่ได้ ใช้ปุ่มด้านบนเพื่อเลือกพื้นที่</sys:String>
+    <sys:String x:Key="Loc.ShortcutEdit">เปลี่ยนปุ่มลัด</sys:String>
+    <sys:String x:Key="Loc.ShortcutPress">กดปุ่มลัดใหม่…</sys:String>
+    <sys:String x:Key="Loc.ShortcutReset">คืนค่าปุ่มลัดเริ่มต้น</sys:String>
+    <sys:String x:Key="Loc.ShortcutInput">ใช้ {0} ร่วมกับตัวอักษรหรือตัวเลข หรือกด F1–F12 กด Esc เพื่อยกเลิก</sys:String>
+    <sys:String x:Key="Loc.ShortcutInvalid">ปุ่มลัดไม่ถูกต้อง ลองใช้ชุดอื่น</sys:String>
+    <sys:String x:Key="Loc.ShortcutConflict">ปุ่มลัดนี้ไม่พร้อมใช้งาน โปรดเลือกชุดอื่น</sys:String>
+    <sys:String x:Key="Loc.ShortcutSaveError">บันทึกปุ่มลัดไม่ได้</sys:String>
     <sys:String x:Key="Loc.TrayHint">เมื่อปิดหน้าต่าง Gift จะยังทำงานอยู่ในถาดระบบ</sys:String>
 
     <sys:String x:Key="Loc.OpenGift">เปิด Gift</sys:String>

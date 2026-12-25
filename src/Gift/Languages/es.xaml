@@ -12,6 +12,13 @@
     <sys:String x:Key="Loc.Shortcut">Atajo de teclado</sys:String>
     <sys:String x:Key="Loc.ShortcutHint">Pulsa para elegir un área. Vuelve a pulsar para detener la grabación.</sys:String>
     <sys:String x:Key="Loc.ShortcutBusy">Atajo no disponible. Usa el botón de arriba para elegir un área.</sys:String>
+    <sys:String x:Key="Loc.ShortcutEdit">Cambiar atajo</sys:String>
+    <sys:String x:Key="Loc.ShortcutPress">Pulsa el nuevo atajo…</sys:String>
+    <sys:String x:Key="Loc.ShortcutReset">Restaurar atajo predeterminado</sys:String>
+    <sys:String x:Key="Loc.ShortcutInput">Usa {0} con una letra o un número, o pulsa F1–F12. Esc para cancelar.</sys:String>
+    <sys:String x:Key="Loc.ShortcutInvalid">Atajo no válido. Prueba otra combinación.</sys:String>
+    <sys:String x:Key="Loc.ShortcutConflict">Atajo no disponible. Elige otro.</sys:String>
+    <sys:String x:Key="Loc.ShortcutSaveError">No se pudo guardar el atajo.</sys:String>
     <sys:String x:Key="Loc.TrayHint">Al cerrar la ventana, Gift sigue en la bandeja del sistema.</sys:String>
 
     <sys:String x:Key="Loc.OpenGift">Abrir Gift</sys:String>

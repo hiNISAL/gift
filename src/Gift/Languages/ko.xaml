@@ -12,6 +12,13 @@
     <sys:String x:Key="Loc.Shortcut">단축키</sys:String>
     <sys:String x:Key="Loc.ShortcutHint">누르면 영역을 선택하고, 다시 누르면 녹화를 멈춥니다.</sys:String>
     <sys:String x:Key="Loc.ShortcutBusy">이미 사용 중인 단축키입니다. 위 버튼으로 영역을 선택하세요.</sys:String>
+    <sys:String x:Key="Loc.ShortcutEdit">단축키 변경</sys:String>
+    <sys:String x:Key="Loc.ShortcutPress">새 단축키를 누르세요…</sys:String>
+    <sys:String x:Key="Loc.ShortcutReset">기본 단축키로 복원</sys:String>
+    <sys:String x:Key="Loc.ShortcutInput">{0} 키와 문자나 숫자를 함께 누르거나 F1–F12를 누르세요. Esc로 취소합니다.</sys:String>
+    <sys:String x:Key="Loc.ShortcutInvalid">지원하지 않는 조합입니다. 다른 조합을 시도하세요.</sys:String>
+    <sys:String x:Key="Loc.ShortcutConflict">사용할 수 없는 단축키입니다. 다른 단축키를 선택하세요.</sys:String>
+    <sys:String x:Key="Loc.ShortcutSaveError">단축키를 저장할 수 없습니다.</sys:String>
     <sys:String x:Key="Loc.TrayHint">창을 닫아도 Gift는 시스템 트레이에서 계속 실행됩니다.</sys:String>
 
     <sys:String x:Key="Loc.OpenGift">Gift 열기</sys:String>
