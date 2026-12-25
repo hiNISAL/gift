@@ -1,0 +1,62 @@
+<Window x:Class="Gift.Windows.RecordingToolbar"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="{DynamicResource Loc.RecordingTitle}"
+        Language="{DynamicResource UiLanguage}"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        ShowActivated="False"
+        Topmost="True"
+        SizeToContent="WidthAndHeight"
+        UseLayoutRounding="True"
+        FontFamily="{StaticResource Font.Ui}"
+        FontSize="13">
+    <Window.Resources>
+        <Storyboard x:Key="Pulse" RepeatBehavior="Forever" AutoReverse="True">
+            <DoubleAnimation Storyboard.TargetName="RecordingDot" Storyboard.TargetProperty="Opacity" From="1" To="0.25" Duration="0:0:0.7">
+                <DoubleAnimation.EasingFunction>
+                    <SineEase EasingMode="EaseInOut" />
+                </DoubleAnimation.EasingFunction>
+            </DoubleAnimation>
+        </Storyboard>
+        <Storyboard x:Key="Spin" RepeatBehavior="Forever">
+            <DoubleAnimation Storyboard.TargetName="SpinnerRotation" Storyboard.TargetProperty="Angle" From="0" To="360" Duration="0:0:0.9" />
+        </Storyboard>
+    </Window.Resources>
+
+    <!-- The margin leaves room for the drop shadow inside the transparent window. -->
+    <Border x:Name="Bar" Style="{StaticResource Hud}" Margin="10" Height="42" CornerRadius="21" Padding="15,0,6,0" Cursor="SizeAll">
+        <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+            <Ellipse x:Name="RecordingDot" Width="10" Height="10" Fill="{StaticResource Brush.Recording}" VerticalAlignment="Center" />
+            <TextBlock x:Name="TimeText" Text="00:00" FontSize="14" FontWeight="SemiBold" Typography.NumeralAlignment="Tabular"
+                       Margin="9,0,12,1" VerticalAlignment="Center" />
+
+            <StackPanel x:Name="Buttons" Orientation="Horizontal" VerticalAlignment="Center">
+                <Button Style="{StaticResource Button.Stop}" Click="OnStopClick" ToolTip="{DynamicResource Loc.StopHint}"
+                        AutomationProperties.Name="{DynamicResource Loc.Stop}">
+                    <StackPanel Orientation="Horizontal">
+                        <Rectangle Width="9" Height="9" RadiusX="2" RadiusY="2" Fill="{DynamicResource Brush.AccentForeground}" Margin="0,0,7,0" VerticalAlignment="Center" />
+                        <TextBlock Text="{DynamicResource Loc.Stop}" FontWeight="SemiBold" VerticalAlignment="Center" />
+                    </StackPanel>
+                </Button>
+                <Button Style="{StaticResource Button.HudIcon}" Margin="8,0,0,0" Click="OnDiscardClick"
+                        ToolTip="{DynamicResource Loc.Discard}" AutomationProperties.Name="{DynamicResource Loc.Discard}">
+                    <TextBlock Style="{StaticResource Text.Icon}" Text="&#xE74D;" FontSize="14" />
+                </Button>
+            </StackPanel>
+
+            <StackPanel x:Name="Busy" Orientation="Horizontal" VerticalAlignment="Center" Margin="0,0,10,0" Visibility="Collapsed">
+                <Path Width="16" Height="16" Stretch="None" Data="M8,1.5 A6.5,6.5 0 1 1 1.5,8" StrokeThickness="2" StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+                      Stroke="{DynamicResource Brush.HudTextSecondary}" RenderTransformOrigin="0.5,0.5" VerticalAlignment="Center">
+                    <Path.RenderTransform>
+                        <RotateTransform x:Name="SpinnerRotation" />
+                    </Path.RenderTransform>
+                </Path>
+                <TextBlock Text="{DynamicResource Loc.Finishing}" Foreground="{DynamicResource Brush.HudTextSecondary}" Margin="8,0,0,0" VerticalAlignment="Center" />
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</Window>

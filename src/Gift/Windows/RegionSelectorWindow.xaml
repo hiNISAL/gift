@@ -1,0 +1,60 @@
+<Window x:Class="Gift.Windows.RegionSelectorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:ui="clr-namespace:Gift.Controls"
+        Title="{DynamicResource Loc.SelectTitle}"
+        Language="{DynamicResource UiLanguage}"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        Topmost="True"
+        Background="Black"
+        UseLayoutRounding="True"
+        FontFamily="{StaticResource Font.Ui}"
+        FontSize="13">
+    <Canvas x:Name="Root" Background="Transparent" Cursor="Cross" ClipToBounds="True">
+        <!-- Frozen screenshot, one bitmap pixel per physical screen pixel. -->
+        <Image x:Name="Snapshot" Stretch="Fill" RenderOptions.BitmapScalingMode="NearestNeighbor" IsHitTestVisible="False" />
+
+        <!-- Darkens everything except the selection (even-odd geometry with a hole). -->
+        <Path x:Name="Dim" Fill="{StaticResource Brush.Dim}" IsHitTestVisible="False" />
+
+        <Rectangle x:Name="Outline" IsHitTestVisible="False" Visibility="Collapsed" />
+        <Canvas x:Name="Handles" IsHitTestVisible="False" Visibility="Collapsed" />
+
+        <Border x:Name="SizeBadge" Style="{StaticResource Hud}" CornerRadius="6" Padding="8,3,8,4" IsHitTestVisible="False" Visibility="Collapsed">
+            <TextBlock x:Name="SizeText" FontSize="12" FontFamily="{StaticResource Font.Mono}" />
+        </Border>
+
+        <Border x:Name="Hint" Style="{StaticResource Hud}" CornerRadius="18" Padding="16,8,16,8" IsHitTestVisible="False">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="{DynamicResource Loc.SelectHint}" VerticalAlignment="Center" />
+                <Border Style="{StaticResource Keycap}" Margin="16,0,6,0" VerticalAlignment="Center">
+                    <TextBlock Text="Enter" />
+                </Border>
+                <TextBlock Text="{DynamicResource Loc.Start}" Foreground="{DynamicResource Brush.HudTextSecondary}" VerticalAlignment="Center" />
+                <Border Style="{StaticResource Keycap}" Margin="14,0,6,0" VerticalAlignment="Center">
+                    <TextBlock Text="Esc" />
+                </Border>
+                <TextBlock Text="{DynamicResource Loc.Cancel}" Foreground="{DynamicResource Brush.HudTextSecondary}" VerticalAlignment="Center" />
+            </StackPanel>
+        </Border>
+
+        <Border x:Name="ActionBar" Style="{StaticResource Hud}" CornerRadius="10" Padding="5" Visibility="Collapsed" Cursor="Arrow">
+            <StackPanel Orientation="Horizontal">
+                <Button Style="{StaticResource Button.Accent}" Focusable="False" Padding="12,0,14,0" Click="OnStartClick"
+                        AutomationProperties.Name="{DynamicResource Loc.StartRecording}" ToolTip="{DynamicResource Loc.StartHint}">
+                    <StackPanel Orientation="Horizontal">
+                        <Grid Width="14" Height="14" Margin="0,0,7,0" VerticalAlignment="Center">
+                            <Ellipse Stroke="{DynamicResource Brush.AccentForeground}" StrokeThickness="1.6" />
+                            <Ellipse Fill="{DynamicResource Brush.AccentForeground}" Margin="3.8" />
+                        </Grid>
+                        <TextBlock Text="{DynamicResource Loc.StartRecording}" FontWeight="SemiBold" VerticalAlignment="Center" />
+                    </StackPanel>
+                </Button>
+                <Button Style="{StaticResource Button.Subtle}" Focusable="False" Padding="12,0" Margin="4,0,0,0" Content="{DynamicResource Loc.Cancel}"
+                        Foreground="{DynamicResource Brush.HudText}" Click="OnCancelClick" ToolTip="{DynamicResource Loc.CancelHint}" />
+            </StackPanel>
+        </Border>
+    </Canvas>
+</Window>

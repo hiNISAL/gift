@@ -1,0 +1,17 @@
+<Application x:Class="Gift.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             ShutdownMode="OnExplicitShutdown">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <!-- ThemeManager overlays the dark palette when needed. -->
+                <ResourceDictionary Source="Themes/Light.xaml" />
+                <ResourceDictionary Source="Themes/Logo.xaml" />
+                <ResourceDictionary Source="Themes/Styles.xaml" />
+                <!-- Keep English available as a fallback for any untranslated key. -->
+                <ResourceDictionary Source="Languages/en-US.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

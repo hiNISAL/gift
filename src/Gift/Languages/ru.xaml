@@ -1,0 +1,59 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=System.Runtime">
+    <sys:String x:Key="Loc.Tagline">Запись экрана в GIF</sys:String>
+    <sys:String x:Key="Loc.ChooseArea">Выбрать область</sys:String>
+    <sys:String x:Key="Loc.Language">Язык</sys:String>
+    <sys:String x:Key="Loc.System">Как в системе</sys:String>
+    <sys:String x:Key="Loc.Light">Светлая</sys:String>
+    <sys:String x:Key="Loc.Dark">Тёмная</sys:String>
+    <sys:String x:Key="Loc.Theme">Тема: {0}</sys:String>
+    <sys:String x:Key="Loc.NextTheme">Включить тему «{0}»</sys:String>
+    <sys:String x:Key="Loc.Shortcut">Сочетание клавиш</sys:String>
+    <sys:String x:Key="Loc.ShortcutHint">Нажмите для выбора области. Нажмите ещё раз, чтобы остановить запись.</sys:String>
+    <sys:String x:Key="Loc.ShortcutBusy">Сочетание занято. Выберите область кнопкой выше.</sys:String>
+    <sys:String x:Key="Loc.TrayHint">При закрытии окна Gift остаётся в области уведомлений.</sys:String>
+
+    <sys:String x:Key="Loc.OpenGift">Открыть Gift</sys:String>
+    <sys:String x:Key="Loc.Exit">Выйти из Gift</sys:String>
+    <sys:String x:Key="Loc.TrayTitle">Gift — Выбрать область ({0})</sys:String>
+    <sys:String x:Key="Loc.TrayRunning">Gift работает в фоновом режиме</sys:String>
+    <sys:String x:Key="Loc.TrayHelp">Нажмите {0} для выбора области. Чтобы выйти, щёлкните правой кнопкой мыши по значку Gift в области уведомлений.</sys:String>
+    <sys:String x:Key="Loc.TrayNoShortcut">Чтобы начать запись или выйти, щёлкните правой кнопкой мыши по значку Gift в области уведомлений.</sys:String>
+
+    <sys:String x:Key="Loc.SelectTitle">Gift — Выбор области записи</sys:String>
+    <sys:String x:Key="Loc.SelectHint">Выделите область или щёлкните по окну</sys:String>
+    <sys:String x:Key="Loc.Start">Начать</sys:String>
+    <sys:String x:Key="Loc.StartRecording">Начать запись</sys:String>
+    <sys:String x:Key="Loc.StartHint">Начать запись (Enter)</sys:String>
+    <sys:String x:Key="Loc.Cancel">Отмена</sys:String>
+    <sys:String x:Key="Loc.CancelHint">Отмена (Esc)</sys:String>
+
+    <sys:String x:Key="Loc.RecordingArea">Gift — Область записи</sys:String>
+    <sys:String x:Key="Loc.RecordingTitle">Gift — Идёт запись</sys:String>
+    <sys:String x:Key="Loc.Stop">Стоп</sys:String>
+    <sys:String x:Key="Loc.StopHint">Остановить и создать GIF</sys:String>
+    <sys:String x:Key="Loc.Discard">Удалить запись</sys:String>
+    <sys:String x:Key="Loc.Finishing">Создание GIF…</sys:String>
+
+    <sys:String x:Key="Loc.ResultTitle">Gift — Запись завершена</sys:String>
+    <sys:String x:Key="Loc.ShowFolder">Показать в папке</sys:String>
+    <sys:String x:Key="Loc.Again">Записать снова</sys:String>
+    <sys:String x:Key="Loc.Copy">Копировать GIF</sys:String>
+    <sys:String x:Key="Loc.CopyHint">Скопировать GIF для вставки в чат или папку (Ctrl+C)</sys:String>
+    <sys:String x:Key="Loc.Save">Сохранить…</sys:String>
+    <sys:String x:Key="Loc.SaveHint">Сохранить GIF в файл (Ctrl+S)</sys:String>
+    <sys:String x:Key="Loc.Duration">{0:0.0} с</sys:String>
+    <sys:String x:Key="Loc.Frame">Кадров: {0}</sys:String>
+    <sys:String x:Key="Loc.Frames">Кадров: {0}</sys:String>
+
+    <sys:String x:Key="Loc.PreviewError">Не удалось показать GIF. {0}</sys:String>
+    <sys:String x:Key="Loc.Copied">GIF скопирован. Вставьте его в чат или папку.</sys:String>
+    <sys:String x:Key="Loc.CopyError">Не удалось скопировать GIF. Возможно, буфер обмена занят. {0}</sys:String>
+    <sys:String x:Key="Loc.SaveTitle">Сохранить GIF</sys:String>
+    <sys:String x:Key="Loc.GifFilter">Изображение GIF (*.gif)</sys:String>
+    <sys:String x:Key="Loc.Saved">Файл сохранён: {0}</sys:String>
+    <sys:String x:Key="Loc.SaveError">Не удалось сохранить GIF. {0}</sys:String>
+    <sys:String x:Key="Loc.RecordingError">Не удалось записать GIF. {0}</sys:String>
+    <sys:String x:Key="Loc.UnexpectedError">Произошла ошибка. {0}</sys:String>
+</ResourceDictionary>

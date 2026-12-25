@@ -1,0 +1,59 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=System.Runtime">
+    <sys:String x:Key="Loc.Tagline">Cattura lo schermo in GIF</sys:String>
+    <sys:String x:Key="Loc.ChooseArea">Seleziona area</sys:String>
+    <sys:String x:Key="Loc.Language">Lingua</sys:String>
+    <sys:String x:Key="Loc.System">Lingua di sistema</sys:String>
+    <sys:String x:Key="Loc.Light">Chiaro</sys:String>
+    <sys:String x:Key="Loc.Dark">Scuro</sys:String>
+    <sys:String x:Key="Loc.Theme">Tema: {0}</sys:String>
+    <sys:String x:Key="Loc.NextTheme">Passa a «{0}»</sys:String>
+    <sys:String x:Key="Loc.Shortcut">Scorciatoia</sys:String>
+    <sys:String x:Key="Loc.ShortcutHint">Premi per scegliere un’area. Premi di nuovo per fermare la registrazione.</sys:String>
+    <sys:String x:Key="Loc.ShortcutBusy">Scorciatoia non disponibile. Usa il pulsante in alto per scegliere un’area.</sys:String>
+    <sys:String x:Key="Loc.TrayHint">Quando chiudi la finestra, Gift resta nell’area di notifica.</sys:String>
+
+    <sys:String x:Key="Loc.OpenGift">Apri Gift</sys:String>
+    <sys:String x:Key="Loc.Exit">Esci da Gift</sys:String>
+    <sys:String x:Key="Loc.TrayTitle">Gift — Seleziona area ({0})</sys:String>
+    <sys:String x:Key="Loc.TrayRunning">Gift è in esecuzione in background</sys:String>
+    <sys:String x:Key="Loc.TrayHelp">Premi {0} per scegliere un’area. Per uscire, fai clic con il pulsante destro sull’icona nell’area di notifica.</sys:String>
+    <sys:String x:Key="Loc.TrayNoShortcut">Per registrare o uscire, fai clic con il pulsante destro sull’icona nell’area di notifica.</sys:String>
+
+    <sys:String x:Key="Loc.SelectTitle">Gift — Seleziona area</sys:String>
+    <sys:String x:Key="Loc.SelectHint">Trascina sull’area o fai clic su una finestra</sys:String>
+    <sys:String x:Key="Loc.Start">Avvia</sys:String>
+    <sys:String x:Key="Loc.StartRecording">Avvia registrazione</sys:String>
+    <sys:String x:Key="Loc.StartHint">Avvia registrazione (Invio)</sys:String>
+    <sys:String x:Key="Loc.Cancel">Annulla</sys:String>
+    <sys:String x:Key="Loc.CancelHint">Annulla (Esc)</sys:String>
+
+    <sys:String x:Key="Loc.RecordingArea">Gift — Area di registrazione</sys:String>
+    <sys:String x:Key="Loc.RecordingTitle">Gift — Registrazione in corso</sys:String>
+    <sys:String x:Key="Loc.Stop">Ferma</sys:String>
+    <sys:String x:Key="Loc.StopHint">Ferma e crea la GIF</sys:String>
+    <sys:String x:Key="Loc.Discard">Scarta registrazione</sys:String>
+    <sys:String x:Key="Loc.Finishing">Creazione GIF…</sys:String>
+
+    <sys:String x:Key="Loc.ResultTitle">Gift — Registrazione completata</sys:String>
+    <sys:String x:Key="Loc.ShowFolder">Apri cartella</sys:String>
+    <sys:String x:Key="Loc.Again">Registra di nuovo</sys:String>
+    <sys:String x:Key="Loc.Copy">Copia GIF</sys:String>
+    <sys:String x:Key="Loc.CopyHint">Copia la GIF per incollarla in una chat o cartella (Ctrl+C)</sys:String>
+    <sys:String x:Key="Loc.Save">Salva con nome…</sys:String>
+    <sys:String x:Key="Loc.SaveHint">Salva come file GIF (Ctrl+S)</sys:String>
+    <sys:String x:Key="Loc.Duration">{0:0.0} s</sys:String>
+    <sys:String x:Key="Loc.Frame">{0} fotogramma</sys:String>
+    <sys:String x:Key="Loc.Frames">{0} fotogrammi</sys:String>
+
+    <sys:String x:Key="Loc.PreviewError">Anteprima GIF non disponibile. {0}</sys:String>
+    <sys:String x:Key="Loc.Copied">GIF copiata. Incollala in una chat o cartella.</sys:String>
+    <sys:String x:Key="Loc.CopyError">Impossibile copiare. Gli Appunti potrebbero essere in uso. {0}</sys:String>
+    <sys:String x:Key="Loc.SaveTitle">Salva GIF</sys:String>
+    <sys:String x:Key="Loc.GifFilter">Immagine GIF (*.gif)</sys:String>
+    <sys:String x:Key="Loc.Saved">File salvato: {0}</sys:String>
+    <sys:String x:Key="Loc.SaveError">Impossibile salvare la GIF. {0}</sys:String>
+    <sys:String x:Key="Loc.RecordingError">Registrazione non riuscita. {0}</sys:String>
+    <sys:String x:Key="Loc.UnexpectedError">Si è verificato un errore imprevisto. {0}</sys:String>
+</ResourceDictionary>

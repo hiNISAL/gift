@@ -1,0 +1,59 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=System.Runtime">
+    <sys:String x:Key="Loc.Tagline">框选屏幕，录成 GIF</sys:String>
+    <sys:String x:Key="Loc.ChooseArea">选择录制区域</sys:String>
+    <sys:String x:Key="Loc.Language">语言</sys:String>
+    <sys:String x:Key="Loc.System">跟随系统</sys:String>
+    <sys:String x:Key="Loc.Light">浅色</sys:String>
+    <sys:String x:Key="Loc.Dark">深色</sys:String>
+    <sys:String x:Key="Loc.Theme">外观：{0}</sys:String>
+    <sys:String x:Key="Loc.NextTheme">切换到{0}</sys:String>
+    <sys:String x:Key="Loc.Shortcut">快捷键</sys:String>
+    <sys:String x:Key="Loc.ShortcutHint">按快捷键框选区域，录制中再按一次即可停止。</sys:String>
+    <sys:String x:Key="Loc.ShortcutBusy">快捷键已被占用，请用上方按钮选择录制区域。</sys:String>
+    <sys:String x:Key="Loc.TrayHint">关闭窗口后，Gift 会在系统托盘继续运行。</sys:String>
+
+    <sys:String x:Key="Loc.OpenGift">打开主窗口</sys:String>
+    <sys:String x:Key="Loc.Exit">退出 Gift</sys:String>
+    <sys:String x:Key="Loc.TrayTitle">Gift - 选择录制区域（{0}）</sys:String>
+    <sys:String x:Key="Loc.TrayRunning">Gift 仍在后台运行</sys:String>
+    <sys:String x:Key="Loc.TrayHelp">按 {0} 选择录制区域，右键单击托盘图标可退出。</sys:String>
+    <sys:String x:Key="Loc.TrayNoShortcut">右键单击托盘图标可录制或退出。</sys:String>
+
+    <sys:String x:Key="Loc.SelectTitle">Gift - 选择录制区域</sys:String>
+    <sys:String x:Key="Loc.SelectHint">拖动框选区域，或单击选中窗口</sys:String>
+    <sys:String x:Key="Loc.Start">开始</sys:String>
+    <sys:String x:Key="Loc.StartRecording">开始录制</sys:String>
+    <sys:String x:Key="Loc.StartHint">开始录制 (Enter)</sys:String>
+    <sys:String x:Key="Loc.Cancel">取消</sys:String>
+    <sys:String x:Key="Loc.CancelHint">取消 (Esc)</sys:String>
+
+    <sys:String x:Key="Loc.RecordingArea">Gift - 录制区域</sys:String>
+    <sys:String x:Key="Loc.RecordingTitle">Gift - 录制中</sys:String>
+    <sys:String x:Key="Loc.Stop">停止</sys:String>
+    <sys:String x:Key="Loc.StopHint">停止并生成 GIF</sys:String>
+    <sys:String x:Key="Loc.Discard">放弃本次录制</sys:String>
+    <sys:String x:Key="Loc.Finishing">正在生成 GIF…</sys:String>
+
+    <sys:String x:Key="Loc.ResultTitle">Gift - 录制完成</sys:String>
+    <sys:String x:Key="Loc.ShowFolder">打开文件夹</sys:String>
+    <sys:String x:Key="Loc.Again">重新录制</sys:String>
+    <sys:String x:Key="Loc.Copy">复制 GIF</sys:String>
+    <sys:String x:Key="Loc.CopyHint">复制 GIF 文件，可粘贴到聊天窗口或文件夹 (Ctrl+C)</sys:String>
+    <sys:String x:Key="Loc.Save">另存为…</sys:String>
+    <sys:String x:Key="Loc.SaveHint">另存为 GIF 文件 (Ctrl+S)</sys:String>
+    <sys:String x:Key="Loc.Duration">{0:0.0} 秒</sys:String>
+    <sys:String x:Key="Loc.Frame">{0} 帧</sys:String>
+    <sys:String x:Key="Loc.Frames">{0} 帧</sys:String>
+
+    <sys:String x:Key="Loc.PreviewError">无法预览 GIF。{0}</sys:String>
+    <sys:String x:Key="Loc.Copied">已复制 GIF，可粘贴到聊天窗口或文件夹。</sys:String>
+    <sys:String x:Key="Loc.CopyError">复制失败，剪贴板可能被其他程序占用。{0}</sys:String>
+    <sys:String x:Key="Loc.SaveTitle">保存 GIF</sys:String>
+    <sys:String x:Key="Loc.GifFilter">GIF 动图 (*.gif)</sys:String>
+    <sys:String x:Key="Loc.Saved">已保存 {0}</sys:String>
+    <sys:String x:Key="Loc.SaveError">保存失败。{0}</sys:String>
+    <sys:String x:Key="Loc.RecordingError">录制失败。{0}</sys:String>
+    <sys:String x:Key="Loc.UnexpectedError">出现意外错误。{0}</sys:String>
+</ResourceDictionary>

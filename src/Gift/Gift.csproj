@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <!-- Only for the tray icon (NotifyIcon). -->
+    <UseWindowsForms>true</UseWindowsForms>
+    <!-- WPF and WinForms share type names (Application, Clipboard, ...); keep usings explicit. -->
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\gift.ico</ApplicationIcon>
+    <AssemblyName>Gift</AssemblyName>
+    <RootNamespace>Gift</RootNamespace>
+    <Product>Gift</Product>
+    <Description>Record a screen region as an animated GIF</Description>
+    <Version>0.1.0</Version>
+    <!-- WFO0003 asks WinForms apps to set DPI mode in code; this is a WPF app, where app.manifest is the right place. -->
+    <NoWarn>$(NoWarn);WFO0003</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\gift.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Gift.Core\Gift.Core.csproj" />
+    <InternalsVisibleTo Include="Gift.Tests" />
+  </ItemGroup>
+
+</Project>

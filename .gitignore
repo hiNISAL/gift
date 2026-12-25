@@ -1,0 +1,38 @@
+## .NET build output
+bin/
+obj/
+publish/
+artifacts/
+TestResults/
+
+## IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
+
+## Local notes, captures and diagnostics
+/docs/
+*.md
+!/README.md
+!/README.en.md
+*.gif
+*.log
+*.dmp
+*.tmp
+*_wpftmp.csproj
+*.local.*
+settings.json
+
+## Private configuration and signing material
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+*.snk
+*.pubxml
+*.publishsettings

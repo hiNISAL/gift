@@ -1,0 +1,59 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=System.Runtime">
+    <sys:String x:Key="Loc.Tagline">Grave a tela em GIF</sys:String>
+    <sys:String x:Key="Loc.ChooseArea">Selecionar área</sys:String>
+    <sys:String x:Key="Loc.Language">Idioma</sys:String>
+    <sys:String x:Key="Loc.System">Idioma do sistema</sys:String>
+    <sys:String x:Key="Loc.Light">Claro</sys:String>
+    <sys:String x:Key="Loc.Dark">Escuro</sys:String>
+    <sys:String x:Key="Loc.Theme">Tema: {0}</sys:String>
+    <sys:String x:Key="Loc.NextTheme">Mudar para “{0}”</sys:String>
+    <sys:String x:Key="Loc.Shortcut">Atalho</sys:String>
+    <sys:String x:Key="Loc.ShortcutHint">Pressione para selecionar uma área. Pressione de novo para parar a gravação.</sys:String>
+    <sys:String x:Key="Loc.ShortcutBusy">Atalho indisponível. Use o botão acima para selecionar uma área.</sys:String>
+    <sys:String x:Key="Loc.TrayHint">Ao fechar a janela, o Gift continua na área de notificação.</sys:String>
+
+    <sys:String x:Key="Loc.OpenGift">Abrir Gift</sys:String>
+    <sys:String x:Key="Loc.Exit">Sair do Gift</sys:String>
+    <sys:String x:Key="Loc.TrayTitle">Gift — Selecionar área ({0})</sys:String>
+    <sys:String x:Key="Loc.TrayRunning">O Gift continua em segundo plano</sys:String>
+    <sys:String x:Key="Loc.TrayHelp">Pressione {0} para selecionar uma área. Para sair, clique com o botão direito no ícone da área de notificação.</sys:String>
+    <sys:String x:Key="Loc.TrayNoShortcut">Para gravar ou sair, clique com o botão direito no ícone da área de notificação.</sys:String>
+
+    <sys:String x:Key="Loc.SelectTitle">Gift — Selecionar área</sys:String>
+    <sys:String x:Key="Loc.SelectHint">Arraste para selecionar uma área ou clique em uma janela</sys:String>
+    <sys:String x:Key="Loc.Start">Iniciar</sys:String>
+    <sys:String x:Key="Loc.StartRecording">Iniciar gravação</sys:String>
+    <sys:String x:Key="Loc.StartHint">Iniciar gravação (Enter)</sys:String>
+    <sys:String x:Key="Loc.Cancel">Cancelar</sys:String>
+    <sys:String x:Key="Loc.CancelHint">Cancelar (Esc)</sys:String>
+
+    <sys:String x:Key="Loc.RecordingArea">Gift — Área de gravação</sys:String>
+    <sys:String x:Key="Loc.RecordingTitle">Gift — Gravando</sys:String>
+    <sys:String x:Key="Loc.Stop">Parar</sys:String>
+    <sys:String x:Key="Loc.StopHint">Parar e criar o GIF</sys:String>
+    <sys:String x:Key="Loc.Discard">Descartar gravação</sys:String>
+    <sys:String x:Key="Loc.Finishing">Criando GIF…</sys:String>
+
+    <sys:String x:Key="Loc.ResultTitle">Gift — Gravação concluída</sys:String>
+    <sys:String x:Key="Loc.ShowFolder">Abrir pasta</sys:String>
+    <sys:String x:Key="Loc.Again">Gravar de novo</sys:String>
+    <sys:String x:Key="Loc.Copy">Copiar GIF</sys:String>
+    <sys:String x:Key="Loc.CopyHint">Copie o GIF para colar em uma conversa ou pasta (Ctrl+C)</sys:String>
+    <sys:String x:Key="Loc.Save">Salvar como…</sys:String>
+    <sys:String x:Key="Loc.SaveHint">Salvar como arquivo GIF (Ctrl+S)</sys:String>
+    <sys:String x:Key="Loc.Duration">{0:0.0} s</sys:String>
+    <sys:String x:Key="Loc.Frame">{0} quadro</sys:String>
+    <sys:String x:Key="Loc.Frames">{0} quadros</sys:String>
+
+    <sys:String x:Key="Loc.PreviewError">Não foi possível visualizar o GIF. {0}</sys:String>
+    <sys:String x:Key="Loc.Copied">GIF copiado. Cole em uma conversa ou pasta.</sys:String>
+    <sys:String x:Key="Loc.CopyError">Não foi possível copiar. A área de transferência pode estar em uso. {0}</sys:String>
+    <sys:String x:Key="Loc.SaveTitle">Salvar GIF</sys:String>
+    <sys:String x:Key="Loc.GifFilter">Imagem GIF (*.gif)</sys:String>
+    <sys:String x:Key="Loc.Saved">Arquivo salvo: {0}</sys:String>
+    <sys:String x:Key="Loc.SaveError">Não foi possível salvar o GIF. {0}</sys:String>
+    <sys:String x:Key="Loc.RecordingError">Falha na gravação. {0}</sys:String>
+    <sys:String x:Key="Loc.UnexpectedError">Ocorreu um erro inesperado. {0}</sys:String>
+</ResourceDictionary>

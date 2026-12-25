@@ -1,0 +1,59 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=System.Runtime">
+    <sys:String x:Key="Loc.Tagline">Record your screen as a GIF</sys:String>
+    <sys:String x:Key="Loc.ChooseArea">Select area</sys:String>
+    <sys:String x:Key="Loc.Language">Language</sys:String>
+    <sys:String x:Key="Loc.System">Use system setting</sys:String>
+    <sys:String x:Key="Loc.Light">Light</sys:String>
+    <sys:String x:Key="Loc.Dark">Dark</sys:String>
+    <sys:String x:Key="Loc.Theme">Theme: {0}</sys:String>
+    <sys:String x:Key="Loc.NextTheme">Switch to {0}</sys:String>
+    <sys:String x:Key="Loc.Shortcut">Shortcut</sys:String>
+    <sys:String x:Key="Loc.ShortcutHint">Press to select an area. Press again to stop recording.</sys:String>
+    <sys:String x:Key="Loc.ShortcutBusy">Shortcut unavailable. Use the button above to select an area.</sys:String>
+    <sys:String x:Key="Loc.TrayHint">Closing this window keeps Gift in the system tray.</sys:String>
+
+    <sys:String x:Key="Loc.OpenGift">Open Gift</sys:String>
+    <sys:String x:Key="Loc.Exit">Quit Gift</sys:String>
+    <sys:String x:Key="Loc.TrayTitle">Gift — Select area ({0})</sys:String>
+    <sys:String x:Key="Loc.TrayRunning">Gift is still running</sys:String>
+    <sys:String x:Key="Loc.TrayHelp">Press {0} to select an area. Right-click the tray icon to quit.</sys:String>
+    <sys:String x:Key="Loc.TrayNoShortcut">Right-click the tray icon to record or quit.</sys:String>
+
+    <sys:String x:Key="Loc.SelectTitle">Gift — Select an area</sys:String>
+    <sys:String x:Key="Loc.SelectHint">Drag to select an area or click a window</sys:String>
+    <sys:String x:Key="Loc.Start">Start</sys:String>
+    <sys:String x:Key="Loc.StartRecording">Start recording</sys:String>
+    <sys:String x:Key="Loc.StartHint">Start recording (Enter)</sys:String>
+    <sys:String x:Key="Loc.Cancel">Cancel</sys:String>
+    <sys:String x:Key="Loc.CancelHint">Cancel (Esc)</sys:String>
+
+    <sys:String x:Key="Loc.RecordingArea">Gift — Recording area</sys:String>
+    <sys:String x:Key="Loc.RecordingTitle">Gift — Recording</sys:String>
+    <sys:String x:Key="Loc.Stop">Stop</sys:String>
+    <sys:String x:Key="Loc.StopHint">Stop and create GIF</sys:String>
+    <sys:String x:Key="Loc.Discard">Discard recording</sys:String>
+    <sys:String x:Key="Loc.Finishing">Creating GIF…</sys:String>
+
+    <sys:String x:Key="Loc.ResultTitle">Gift — Recording complete</sys:String>
+    <sys:String x:Key="Loc.ShowFolder">Show in folder</sys:String>
+    <sys:String x:Key="Loc.Again">Record again</sys:String>
+    <sys:String x:Key="Loc.Copy">Copy GIF</sys:String>
+    <sys:String x:Key="Loc.CopyHint">Copy the GIF file to paste into a chat or folder (Ctrl+C)</sys:String>
+    <sys:String x:Key="Loc.Save">Save as…</sys:String>
+    <sys:String x:Key="Loc.SaveHint">Save the GIF to a file (Ctrl+S)</sys:String>
+    <sys:String x:Key="Loc.Duration">{0:0.0} s</sys:String>
+    <sys:String x:Key="Loc.Frame">{0} frame</sys:String>
+    <sys:String x:Key="Loc.Frames">{0} frames</sys:String>
+
+    <sys:String x:Key="Loc.PreviewError">Cannot preview GIF. {0}</sys:String>
+    <sys:String x:Key="Loc.Copied">GIF copied. Paste it into a chat or folder.</sys:String>
+    <sys:String x:Key="Loc.CopyError">Cannot copy. The clipboard may be busy. {0}</sys:String>
+    <sys:String x:Key="Loc.SaveTitle">Save GIF</sys:String>
+    <sys:String x:Key="Loc.GifFilter">GIF image (*.gif)</sys:String>
+    <sys:String x:Key="Loc.Saved">Saved {0}</sys:String>
+    <sys:String x:Key="Loc.SaveError">Cannot save GIF. {0}</sys:String>
+    <sys:String x:Key="Loc.RecordingError">Recording failed. {0}</sys:String>
+    <sys:String x:Key="Loc.UnexpectedError">An unexpected error occurred. {0}</sys:String>
+</ResourceDictionary>

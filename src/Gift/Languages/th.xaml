@@ -1,0 +1,59 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=System.Runtime">
+    <sys:String x:Key="Loc.Tagline">บันทึกหน้าจอเป็น GIF</sys:String>
+    <sys:String x:Key="Loc.ChooseArea">เลือกพื้นที่</sys:String>
+    <sys:String x:Key="Loc.Language">ภาษา</sys:String>
+    <sys:String x:Key="Loc.System">ตามระบบ</sys:String>
+    <sys:String x:Key="Loc.Light">สว่าง</sys:String>
+    <sys:String x:Key="Loc.Dark">มืด</sys:String>
+    <sys:String x:Key="Loc.Theme">ธีม: {0}</sys:String>
+    <sys:String x:Key="Loc.NextTheme">เปลี่ยนเป็น {0}</sys:String>
+    <sys:String x:Key="Loc.Shortcut">แป้นพิมพ์ลัด</sys:String>
+    <sys:String x:Key="Loc.ShortcutHint">กดเพื่อเลือกพื้นที่ กดอีกครั้งเพื่อหยุดบันทึก</sys:String>
+    <sys:String x:Key="Loc.ShortcutBusy">แป้นพิมพ์ลัดนี้ใช้ไม่ได้ ใช้ปุ่มด้านบนเพื่อเลือกพื้นที่</sys:String>
+    <sys:String x:Key="Loc.TrayHint">เมื่อปิดหน้าต่าง Gift จะยังทำงานอยู่ในถาดระบบ</sys:String>
+
+    <sys:String x:Key="Loc.OpenGift">เปิด Gift</sys:String>
+    <sys:String x:Key="Loc.Exit">ออกจาก Gift</sys:String>
+    <sys:String x:Key="Loc.TrayTitle">Gift — เลือกพื้นที่ ({0})</sys:String>
+    <sys:String x:Key="Loc.TrayRunning">Gift ยังทำงานอยู่</sys:String>
+    <sys:String x:Key="Loc.TrayHelp">กด {0} เพื่อเลือกพื้นที่ คลิกขวาที่ไอคอนในถาดระบบเพื่อออก</sys:String>
+    <sys:String x:Key="Loc.TrayNoShortcut">คลิกขวาที่ไอคอนในถาดระบบเพื่อบันทึกหรือออก</sys:String>
+
+    <sys:String x:Key="Loc.SelectTitle">Gift — เลือกพื้นที่</sys:String>
+    <sys:String x:Key="Loc.SelectHint">ลากเพื่อเลือกพื้นที่หรือคลิกหน้าต่าง</sys:String>
+    <sys:String x:Key="Loc.Start">เริ่ม</sys:String>
+    <sys:String x:Key="Loc.StartRecording">เริ่มบันทึก</sys:String>
+    <sys:String x:Key="Loc.StartHint">เริ่มบันทึก (Enter)</sys:String>
+    <sys:String x:Key="Loc.Cancel">ยกเลิก</sys:String>
+    <sys:String x:Key="Loc.CancelHint">ยกเลิก (Esc)</sys:String>
+
+    <sys:String x:Key="Loc.RecordingArea">Gift — พื้นที่บันทึก</sys:String>
+    <sys:String x:Key="Loc.RecordingTitle">Gift — กำลังบันทึก</sys:String>
+    <sys:String x:Key="Loc.Stop">หยุด</sys:String>
+    <sys:String x:Key="Loc.StopHint">หยุดบันทึกและสร้าง GIF</sys:String>
+    <sys:String x:Key="Loc.Discard">ทิ้งการบันทึกนี้</sys:String>
+    <sys:String x:Key="Loc.Finishing">กำลังสร้าง GIF…</sys:String>
+
+    <sys:String x:Key="Loc.ResultTitle">Gift — บันทึกเสร็จแล้ว</sys:String>
+    <sys:String x:Key="Loc.ShowFolder">แสดงในโฟลเดอร์</sys:String>
+    <sys:String x:Key="Loc.Again">บันทึกใหม่</sys:String>
+    <sys:String x:Key="Loc.Copy">คัดลอก GIF</sys:String>
+    <sys:String x:Key="Loc.CopyHint">คัดลอกไฟล์ GIF เพื่อวางในแชตหรือโฟลเดอร์ (Ctrl+C)</sys:String>
+    <sys:String x:Key="Loc.Save">บันทึกเป็น…</sys:String>
+    <sys:String x:Key="Loc.SaveHint">บันทึกเป็นไฟล์ GIF (Ctrl+S)</sys:String>
+    <sys:String x:Key="Loc.Duration">{0:0.0} วินาที</sys:String>
+    <sys:String x:Key="Loc.Frame">{0} เฟรม</sys:String>
+    <sys:String x:Key="Loc.Frames">{0} เฟรม</sys:String>
+
+    <sys:String x:Key="Loc.PreviewError">แสดงตัวอย่าง GIF ไม่ได้ {0}</sys:String>
+    <sys:String x:Key="Loc.Copied">คัดลอก GIF แล้ว วางในแชตหรือโฟลเดอร์ได้เลย</sys:String>
+    <sys:String x:Key="Loc.CopyError">คัดลอกไม่ได้ คลิปบอร์ดอาจกำลังใช้งานอยู่ {0}</sys:String>
+    <sys:String x:Key="Loc.SaveTitle">บันทึก GIF</sys:String>
+    <sys:String x:Key="Loc.GifFilter">รูปภาพ GIF (*.gif)</sys:String>
+    <sys:String x:Key="Loc.Saved">บันทึก {0} แล้ว</sys:String>
+    <sys:String x:Key="Loc.SaveError">บันทึก GIF ไม่ได้ {0}</sys:String>
+    <sys:String x:Key="Loc.RecordingError">บันทึกหน้าจอไม่ได้ {0}</sys:String>
+    <sys:String x:Key="Loc.UnexpectedError">เกิดข้อผิดพลาดที่ไม่คาดคิด {0}</sys:String>
+</ResourceDictionary>

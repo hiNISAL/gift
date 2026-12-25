@@ -1,0 +1,59 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=System.Runtime">
+    <sys:String x:Key="Loc.Tagline">Rekam layar menjadi GIF</sys:String>
+    <sys:String x:Key="Loc.ChooseArea">Pilih area</sys:String>
+    <sys:String x:Key="Loc.Language">Bahasa</sys:String>
+    <sys:String x:Key="Loc.System">Bawaan sistem</sys:String>
+    <sys:String x:Key="Loc.Light">Terang</sys:String>
+    <sys:String x:Key="Loc.Dark">Gelap</sys:String>
+    <sys:String x:Key="Loc.Theme">Tema: {0}</sys:String>
+    <sys:String x:Key="Loc.NextTheme">Ganti ke {0}</sys:String>
+    <sys:String x:Key="Loc.Shortcut">Pintasan</sys:String>
+    <sys:String x:Key="Loc.ShortcutHint">Tekan untuk memilih area. Tekan lagi untuk berhenti merekam.</sys:String>
+    <sys:String x:Key="Loc.ShortcutBusy">Pintasan sudah digunakan. Pilih area dengan tombol di atas.</sys:String>
+    <sys:String x:Key="Loc.TrayHint">Saat jendela ditutup, Gift tetap berjalan di baki sistem.</sys:String>
+
+    <sys:String x:Key="Loc.OpenGift">Buka Gift</sys:String>
+    <sys:String x:Key="Loc.Exit">Keluar dari Gift</sys:String>
+    <sys:String x:Key="Loc.TrayTitle">Gift — Pilih area ({0})</sys:String>
+    <sys:String x:Key="Loc.TrayRunning">Gift masih berjalan</sys:String>
+    <sys:String x:Key="Loc.TrayHelp">Tekan {0} untuk memilih area. Klik kanan ikon di baki sistem untuk keluar.</sys:String>
+    <sys:String x:Key="Loc.TrayNoShortcut">Klik kanan ikon di baki sistem untuk merekam atau keluar.</sys:String>
+
+    <sys:String x:Key="Loc.SelectTitle">Gift — Pilih area</sys:String>
+    <sys:String x:Key="Loc.SelectHint">Seret untuk memilih area atau klik jendela</sys:String>
+    <sys:String x:Key="Loc.Start">Mulai</sys:String>
+    <sys:String x:Key="Loc.StartRecording">Mulai merekam</sys:String>
+    <sys:String x:Key="Loc.StartHint">Mulai merekam (Enter)</sys:String>
+    <sys:String x:Key="Loc.Cancel">Batal</sys:String>
+    <sys:String x:Key="Loc.CancelHint">Batal (Esc)</sys:String>
+
+    <sys:String x:Key="Loc.RecordingArea">Gift — Area rekaman</sys:String>
+    <sys:String x:Key="Loc.RecordingTitle">Gift — Sedang merekam</sys:String>
+    <sys:String x:Key="Loc.Stop">Berhenti</sys:String>
+    <sys:String x:Key="Loc.StopHint">Berhenti merekam dan buat GIF</sys:String>
+    <sys:String x:Key="Loc.Discard">Buang rekaman</sys:String>
+    <sys:String x:Key="Loc.Finishing">Membuat GIF…</sys:String>
+
+    <sys:String x:Key="Loc.ResultTitle">Gift — Rekaman selesai</sys:String>
+    <sys:String x:Key="Loc.ShowFolder">Buka folder</sys:String>
+    <sys:String x:Key="Loc.Again">Rekam ulang</sys:String>
+    <sys:String x:Key="Loc.Copy">Salin GIF</sys:String>
+    <sys:String x:Key="Loc.CopyHint">Salin file GIF untuk ditempel ke obrolan atau folder (Ctrl+C)</sys:String>
+    <sys:String x:Key="Loc.Save">Simpan sebagai…</sys:String>
+    <sys:String x:Key="Loc.SaveHint">Simpan GIF sebagai file (Ctrl+S)</sys:String>
+    <sys:String x:Key="Loc.Duration">{0:0.0} dtk</sys:String>
+    <sys:String x:Key="Loc.Frame">{0} frame</sys:String>
+    <sys:String x:Key="Loc.Frames">{0} frame</sys:String>
+
+    <sys:String x:Key="Loc.PreviewError">Tidak dapat menampilkan pratinjau GIF. {0}</sys:String>
+    <sys:String x:Key="Loc.Copied">GIF disalin. Tempel ke obrolan atau folder.</sys:String>
+    <sys:String x:Key="Loc.CopyError">Gagal menyalin. Papan klip mungkin sedang digunakan. {0}</sys:String>
+    <sys:String x:Key="Loc.SaveTitle">Simpan GIF</sys:String>
+    <sys:String x:Key="Loc.GifFilter">Gambar GIF (*.gif)</sys:String>
+    <sys:String x:Key="Loc.Saved">{0} disimpan</sys:String>
+    <sys:String x:Key="Loc.SaveError">Gagal menyimpan GIF. {0}</sys:String>
+    <sys:String x:Key="Loc.RecordingError">Gagal merekam. {0}</sys:String>
+    <sys:String x:Key="Loc.UnexpectedError">Terjadi kesalahan tak terduga. {0}</sys:String>
+</ResourceDictionary>

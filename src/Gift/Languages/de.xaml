@@ -1,0 +1,59 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=System.Runtime">
+    <sys:String x:Key="Loc.Tagline">GIF-Bildschirmaufnahme</sys:String>
+    <sys:String x:Key="Loc.ChooseArea">Bereich auswählen</sys:String>
+    <sys:String x:Key="Loc.Language">Sprache</sys:String>
+    <sys:String x:Key="Loc.System">Systemeinstellung</sys:String>
+    <sys:String x:Key="Loc.Light">Hell</sys:String>
+    <sys:String x:Key="Loc.Dark">Dunkel</sys:String>
+    <sys:String x:Key="Loc.Theme">Design: {0}</sys:String>
+    <sys:String x:Key="Loc.NextTheme">Zu „{0}“ wechseln</sys:String>
+    <sys:String x:Key="Loc.Shortcut">Tastenkürzel</sys:String>
+    <sys:String x:Key="Loc.ShortcutHint">Zum Auswählen drücken, zum Beenden der Aufnahme erneut drücken.</sys:String>
+    <sys:String x:Key="Loc.ShortcutBusy">Tastenkürzel belegt. Bereich über die Schaltfläche oben auswählen.</sys:String>
+    <sys:String x:Key="Loc.TrayHint">Nach dem Schließen bleibt Gift im Infobereich aktiv.</sys:String>
+
+    <sys:String x:Key="Loc.OpenGift">Gift öffnen</sys:String>
+    <sys:String x:Key="Loc.Exit">Gift beenden</sys:String>
+    <sys:String x:Key="Loc.TrayTitle">Gift — Bereich auswählen ({0})</sys:String>
+    <sys:String x:Key="Loc.TrayRunning">Gift läuft im Hintergrund</sys:String>
+    <sys:String x:Key="Loc.TrayHelp">Mit {0} einen Bereich auswählen. Zum Beenden mit der rechten Maustaste auf das Symbol im Infobereich klicken.</sys:String>
+    <sys:String x:Key="Loc.TrayNoShortcut">Zum Aufnehmen oder Beenden mit der rechten Maustaste auf das Symbol im Infobereich klicken.</sys:String>
+
+    <sys:String x:Key="Loc.SelectTitle">Gift — Bereich auswählen</sys:String>
+    <sys:String x:Key="Loc.SelectHint">Bereich aufziehen oder Fenster anklicken</sys:String>
+    <sys:String x:Key="Loc.Start">Start</sys:String>
+    <sys:String x:Key="Loc.StartRecording">Aufnahme starten</sys:String>
+    <sys:String x:Key="Loc.StartHint">Aufnahme starten (Eingabe)</sys:String>
+    <sys:String x:Key="Loc.Cancel">Abbrechen</sys:String>
+    <sys:String x:Key="Loc.CancelHint">Abbrechen (Esc)</sys:String>
+
+    <sys:String x:Key="Loc.RecordingArea">Gift — Aufnahmebereich</sys:String>
+    <sys:String x:Key="Loc.RecordingTitle">Gift — Aufnahme läuft</sys:String>
+    <sys:String x:Key="Loc.Stop">Stopp</sys:String>
+    <sys:String x:Key="Loc.StopHint">Aufnahme stoppen und GIF erstellen</sys:String>
+    <sys:String x:Key="Loc.Discard">Aufnahme verwerfen</sys:String>
+    <sys:String x:Key="Loc.Finishing">GIF wird erstellt…</sys:String>
+
+    <sys:String x:Key="Loc.ResultTitle">Gift — Aufnahme beendet</sys:String>
+    <sys:String x:Key="Loc.ShowFolder">Ordner öffnen</sys:String>
+    <sys:String x:Key="Loc.Again">Neu aufnehmen</sys:String>
+    <sys:String x:Key="Loc.Copy">GIF kopieren</sys:String>
+    <sys:String x:Key="Loc.CopyHint">GIF zum Einfügen in einen Chat oder Ordner kopieren (Strg+C)</sys:String>
+    <sys:String x:Key="Loc.Save">Speichern unter…</sys:String>
+    <sys:String x:Key="Loc.SaveHint">Als GIF-Datei speichern (Strg+S)</sys:String>
+    <sys:String x:Key="Loc.Duration">{0:0.0} s</sys:String>
+    <sys:String x:Key="Loc.Frame">{0} Bild</sys:String>
+    <sys:String x:Key="Loc.Frames">{0} Bilder</sys:String>
+
+    <sys:String x:Key="Loc.PreviewError">Keine GIF-Vorschau möglich. {0}</sys:String>
+    <sys:String x:Key="Loc.Copied">GIF kopiert. In Chat oder Ordner einfügen.</sys:String>
+    <sys:String x:Key="Loc.CopyError">Kopieren fehlgeschlagen. Die Zwischenablage ist möglicherweise belegt. {0}</sys:String>
+    <sys:String x:Key="Loc.SaveTitle">GIF speichern</sys:String>
+    <sys:String x:Key="Loc.GifFilter">GIF-Bild (*.gif)</sys:String>
+    <sys:String x:Key="Loc.Saved">{0} gespeichert</sys:String>
+    <sys:String x:Key="Loc.SaveError">GIF konnte nicht gespeichert werden. {0}</sys:String>
+    <sys:String x:Key="Loc.RecordingError">Aufnahme fehlgeschlagen. {0}</sys:String>
+    <sys:String x:Key="Loc.UnexpectedError">Unerwarteter Fehler. {0}</sys:String>
+</ResourceDictionary>

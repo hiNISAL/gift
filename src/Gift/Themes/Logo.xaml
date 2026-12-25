@@ -1,0 +1,42 @@
+<!-- Stacked animation frames and play mark; shared vector source for app and ICO. -->
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="Logo.Tile" Color="#292929" />
+    <DrawingGroup x:Key="Logo.Drawing">
+        <GeometryDrawing Brush="{StaticResource Logo.Tile}">
+            <GeometryDrawing.Geometry>
+                <RectangleGeometry Rect="8,8,240,240" RadiusX="54" RadiusY="54" />
+            </GeometryDrawing.Geometry>
+        </GeometryDrawing>
+        <GeometryDrawing Brush="#858585">
+            <GeometryDrawing.Geometry>
+                <RectangleGeometry Rect="48,58,136,114" RadiusX="16" RadiusY="16" />
+            </GeometryDrawing.Geometry>
+        </GeometryDrawing>
+        <GeometryDrawing Brush="White">
+            <GeometryDrawing.Geometry>
+                <RectangleGeometry Rect="74,84,136,114" RadiusX="16" RadiusY="16" />
+            </GeometryDrawing.Geometry>
+        </GeometryDrawing>
+        <GeometryDrawing Brush="{StaticResource Logo.Tile}" Geometry="M131,115 C128,113 126,114 126,118 L126,164 C126,168 129,170 132,168 L168,145 C172,143 172,139 168,137 Z" />
+    </DrawingGroup>
+    <DrawingGroup x:Key="Logo.DrawingSmall">
+        <GeometryDrawing Brush="{StaticResource Logo.Tile}">
+            <GeometryDrawing.Geometry>
+                <RectangleGeometry Rect="8,8,240,240" RadiusX="52" RadiusY="52" />
+            </GeometryDrawing.Geometry>
+        </GeometryDrawing>
+        <GeometryDrawing Brush="#858585">
+            <GeometryDrawing.Geometry>
+                <RectangleGeometry Rect="44,52,144,120" RadiusX="16" RadiusY="16" />
+            </GeometryDrawing.Geometry>
+        </GeometryDrawing>
+        <GeometryDrawing Brush="White">
+            <GeometryDrawing.Geometry>
+                <RectangleGeometry Rect="72,84,144,120" RadiusX="16" RadiusY="16" />
+            </GeometryDrawing.Geometry>
+        </GeometryDrawing>
+        <GeometryDrawing Brush="{StaticResource Logo.Tile}" Geometry="M126,110 L176,144 L126,178 Z" />
+    </DrawingGroup>
+    <DrawingImage x:Key="Logo.Image" Drawing="{StaticResource Logo.Drawing}" />
+</ResourceDictionary>

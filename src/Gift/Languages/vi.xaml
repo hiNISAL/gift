@@ -1,0 +1,59 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=System.Runtime">
+    <sys:String x:Key="Loc.Tagline">Quay màn hình thành GIF</sys:String>
+    <sys:String x:Key="Loc.ChooseArea">Chọn vùng quay</sys:String>
+    <sys:String x:Key="Loc.Language">Ngôn ngữ</sys:String>
+    <sys:String x:Key="Loc.System">Theo hệ thống</sys:String>
+    <sys:String x:Key="Loc.Light">Sáng</sys:String>
+    <sys:String x:Key="Loc.Dark">Tối</sys:String>
+    <sys:String x:Key="Loc.Theme">Giao diện: {0}</sys:String>
+    <sys:String x:Key="Loc.NextTheme">Chuyển sang {0}</sys:String>
+    <sys:String x:Key="Loc.Shortcut">Phím tắt</sys:String>
+    <sys:String x:Key="Loc.ShortcutHint">Nhấn để chọn vùng. Nhấn lần nữa để dừng quay.</sys:String>
+    <sys:String x:Key="Loc.ShortcutBusy">Phím tắt đã được dùng. Dùng nút trên để chọn vùng.</sys:String>
+    <sys:String x:Key="Loc.TrayHint">Khi đóng cửa sổ, Gift vẫn chạy trong khay hệ thống.</sys:String>
+
+    <sys:String x:Key="Loc.OpenGift">Mở Gift</sys:String>
+    <sys:String x:Key="Loc.Exit">Thoát Gift</sys:String>
+    <sys:String x:Key="Loc.TrayTitle">Gift — Chọn vùng quay ({0})</sys:String>
+    <sys:String x:Key="Loc.TrayRunning">Gift vẫn đang chạy</sys:String>
+    <sys:String x:Key="Loc.TrayHelp">Nhấn {0} để chọn vùng. Nhấp chuột phải vào biểu tượng trong khay hệ thống để thoát.</sys:String>
+    <sys:String x:Key="Loc.TrayNoShortcut">Nhấp chuột phải vào biểu tượng trong khay hệ thống để quay hoặc thoát.</sys:String>
+
+    <sys:String x:Key="Loc.SelectTitle">Gift — Chọn vùng quay</sys:String>
+    <sys:String x:Key="Loc.SelectHint">Kéo để chọn vùng hoặc nhấp vào cửa sổ</sys:String>
+    <sys:String x:Key="Loc.Start">Bắt đầu</sys:String>
+    <sys:String x:Key="Loc.StartRecording">Bắt đầu quay</sys:String>
+    <sys:String x:Key="Loc.StartHint">Bắt đầu quay (Enter)</sys:String>
+    <sys:String x:Key="Loc.Cancel">Hủy</sys:String>
+    <sys:String x:Key="Loc.CancelHint">Hủy (Esc)</sys:String>
+
+    <sys:String x:Key="Loc.RecordingArea">Gift — Vùng quay</sys:String>
+    <sys:String x:Key="Loc.RecordingTitle">Gift — Đang quay</sys:String>
+    <sys:String x:Key="Loc.Stop">Dừng</sys:String>
+    <sys:String x:Key="Loc.StopHint">Dừng quay và tạo GIF</sys:String>
+    <sys:String x:Key="Loc.Discard">Bỏ bản ghi</sys:String>
+    <sys:String x:Key="Loc.Finishing">Đang tạo GIF…</sys:String>
+
+    <sys:String x:Key="Loc.ResultTitle">Gift — Đã quay xong</sys:String>
+    <sys:String x:Key="Loc.ShowFolder">Mở thư mục</sys:String>
+    <sys:String x:Key="Loc.Again">Quay bản mới</sys:String>
+    <sys:String x:Key="Loc.Copy">Sao chép GIF</sys:String>
+    <sys:String x:Key="Loc.CopyHint">Sao chép tệp GIF để dán vào cuộc trò chuyện hoặc thư mục (Ctrl+C)</sys:String>
+    <sys:String x:Key="Loc.Save">Lưu thành…</sys:String>
+    <sys:String x:Key="Loc.SaveHint">Lưu thành tệp GIF (Ctrl+S)</sys:String>
+    <sys:String x:Key="Loc.Duration">{0:0.0} giây</sys:String>
+    <sys:String x:Key="Loc.Frame">{0} khung hình</sys:String>
+    <sys:String x:Key="Loc.Frames">{0} khung hình</sys:String>
+
+    <sys:String x:Key="Loc.PreviewError">Không thể xem trước GIF. {0}</sys:String>
+    <sys:String x:Key="Loc.Copied">Đã sao chép GIF. Hãy dán vào cuộc trò chuyện hoặc thư mục.</sys:String>
+    <sys:String x:Key="Loc.CopyError">Không thể sao chép. Bảng tạm có thể đang bận. {0}</sys:String>
+    <sys:String x:Key="Loc.SaveTitle">Lưu GIF</sys:String>
+    <sys:String x:Key="Loc.GifFilter">Ảnh GIF (*.gif)</sys:String>
+    <sys:String x:Key="Loc.Saved">Đã lưu {0}</sys:String>
+    <sys:String x:Key="Loc.SaveError">Không thể lưu GIF. {0}</sys:String>
+    <sys:String x:Key="Loc.RecordingError">Không thể quay màn hình. {0}</sys:String>
+    <sys:String x:Key="Loc.UnexpectedError">Đã xảy ra lỗi không mong muốn. {0}</sys:String>
+</ResourceDictionary>
